@@ -5,16 +5,38 @@
 [![Discord Server](https://img.shields.io/badge/-Join%20our%20Discord-111111?style=for-the-badge&logo=discord)](https://discord.gg/bdTxPbwSEW)
 [![Static Badge](https://img.shields.io/badge/-Nexus%20Mods-111111?style=for-the-badge&logo=nexusmods)](https://www.nexusmods.com/palworld/mods/451)
 
-# PalDefender (PalWorld Server AntiCheat)
+# PalDefender
 
-Implements comprehensive server-side validation to prevent a wide range of known and some yet undiscovered cheats, exploits, and crashes. Before executing any player action, PalDefender checks for potential cheating behavior. Depending on the server's configuration, players attempting such actions are warned, kicked, banned, or IP banned. Currently, PalDefender is available for Windows-based dedicated servers. **Any experienced Linux dev is welcome to help us out.**
+PalDefender protects dedicated Palworld servers from cheats, exploits and crashes. It checks what players do before the server does it, on Windows and on Linux.
 
-## **Get the best servers for modding at [Qonzer](https://qonzer.com/aff.php?aff=61) *(Affiliate Link)*.** 
-*They support PalDefender right out of the box—no special setup or technical knowledge needed. It just works.*
+| Version | State | Wiki |
+| --- | --- | --- |
+| **1.10.2** | Stable | https://ultimeit.github.io/PalDefender/ |
+| **2.0** | Beta | https://ultimeit.github.io/PalDefender/v2/ |
 
-**Use promo code `PalDefender` for a permanent 15% discount when ordering a new Qonzer server. It is available to new and existing customers, but cannot be added by upgrading a server originally purchased without the code.**
+Version 2 adds roles, events, zones, stored bases and the optional **PalDefender Client**, an admin window inside the game in all 17 languages of Palworld. It can still have bugs: try it on a copy of your server first.
 
+![The admin window of version 2](v2/docs/assets/client/dashboard.png)
 
-## PalDefender Wiki
+PalDefender 1.X was originally created by [Ultimeit](https://github.com/Ultimeit). PalDefender 2.X is created by [Zvendson](https://github.com/Zvendson).
 
-The wiki can be found here: https://ultimeit.github.io/PalDefender/
+## Servers at [Qonzer](https://qonzer.com/aff.php?aff=61) *(affiliate link)*
+
+Qonzer supports PalDefender out of the box. The promo code `PalDefender` takes 15% off for good, for new and existing customers. It works when you order a new server and cannot be added to an existing one later.
+
+## Working on the wiki
+
+`v1` is the wiki of version 1.10.2, `v2` the one of version 2. Both are built into one site.
+
+The English pages in `v2/docs/en` are written by hand, one paragraph to a line. The pages of the other languages are made from them and from `v2/translations/<language>.json`, so do not edit those by hand. In `v1`, every language is written by hand.
+
+```sh
+pip install -r requirements.txt
+python v2/tools/translate.py --gaps fr gaps.json   # what is missing in French
+python v2/tools/translate.py --merge fr gaps.json  # takes it over once it is translated
+python v2/tools/translate.py --build               # writes v2/docs/<language>
+mkdocs serve -f v2/mkdocs.yml                      # version 2 alone, follows your changes
+mkdocs serve -f v1/mkdocs.yml                      # both together
+```
+
+A push to `main` publishes both.
