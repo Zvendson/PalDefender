@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{#- The bar above every page of both wikis: which version this one is about, and the way to the other. -#}
+{% set beta = config.extra.wiki == "v2" %}
+{% set texts = {
+  "en": ["PalDefender 1.10.2 is the stable version. PalDefender 2 is in beta.", "Stable", "Beta"],
+  "de": ["PalDefender 1.10.2 ist die stabile Version. PalDefender 2 ist in der Beta.", "Stabil", "Beta"],
+  "es": ["PalDefender 1.10.2 es la versión estable. PalDefender 2 está en beta.", "Estable", "Beta"],
+  "es-MX": ["PalDefender 1.10.2 es la versión estable. PalDefender 2 está en beta.", "Estable", "Beta"],
+  "fr": ["PalDefender 1.10.2 est la version stable. PalDefender 2 est en bêta.", "Stable", "Bêta"],
+  "id": ["PalDefender 1.10.2 adalah versi stabil. PalDefender 2 masih beta.", "Stabil", "Beta"],
+  "it": ["PalDefender 1.10.2 è la versione stabile. PalDefender 2 è in beta.", "Stabile", "Beta"],
+  "ja": ["PalDefender 1.10.2 が安定版です。PalDefender 2 はベータ版です。", "安定版", "ベータ版"],
+  "ko": ["PalDefender 1.10.2가 안정 버전입니다. PalDefender 2는 베타 버전입니다.", "안정", "베타"],
+  "pl": ["PalDefender 1.10.2 to wersja stabilna. PalDefender 2 jest w fazie beta.", "Stabilna", "Beta"],
+  "pt-BR": ["PalDefender 1.10.2 é a versão estável. PalDefender 2 está em beta.", "Estável", "Beta"],
+  "ru": ["PalDefender 1.10.2 — стабильная версия. PalDefender 2 — бета-версия.", "Стабильная", "Бета"],
+  "th": ["PalDefender 1.10.2 คือเวอร์ชันเสถียร ส่วน PalDefender 2 ยังเป็นเบต้า", "เสถียร", "เบต้า"],
+  "tr": ["PalDefender 1.10.2 kararlı sürümdür. PalDefender 2 beta aşamasındadır.", "Kararlı", "Beta"],
+  "vi": ["PalDefender 1.10.2 là phiên bản ổn định. PalDefender 2 đang ở bản beta.", "Ổn định", "Beta"],
+  "zh-Hans": ["PalDefender 1.10.2 是稳定版，PalDefender 2 处于测试阶段。", "稳定版", "测试版"],
+  "zh-Hant": ["PalDefender 1.10.2 是穩定版，PalDefender 2 處於測試階段。", "穩定版", "測試版"]
+} %}
+{#- The first wiki has nine languages and calls Simplified Chinese "zh". -#}
+{% set language = "zh-Hans" if config.theme.language == "zh" else config.theme.language %}
+{% set text = texts[language] or texts["en"] %}
+{% set first = {"de": "de/", "fr": "fr/", "ja": "ja/", "ko": "ko/", "pl": "pl/", "pt-BR": "pt-BR/", "ru": "ru/", "zh-Hans": "zh/"}[language] or "" %}
+{% set second = "" if language == "en" else language ~ "/" %}
+{% set root = base_url ~ "/.." if beta else base_url %}
+{% block announce %}
+<div class="pd-versions">
+  <span>{{ text[0] }}</span>
+  <nav>
+    <a href="{{ root }}/{{ first }}"{% if not beta %} class="pd-here"{% endif %}>1.10.2 · {{ text[1] }}</a>
+    <a href="{{ root }}/v2/{{ second }}"{% if beta %} class="pd-here"{% endif %}>2.0 · {{ text[2] }}</a>
+  </nav>
+</div>
+{% endblock %}

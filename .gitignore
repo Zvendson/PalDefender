@@ -3,3 +3,4 @@ venv/*
 site/*
 /.idea
 Reference/*
+__pycache__/

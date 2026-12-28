@@ -1,0 +1,187 @@
+site_name: PalDefender 2 Wiki
+site_author: "Zvend"
+site_description: "PalDefender: protection and an admin window for dedicated Palworld servers"
+site_url: https://ultimeit.github.io/PalDefender/v2/
+use_directory_urls: true
+repo_url: https://github.com/Ultimeit/PalDefender
+repo_name: Ultimeit/PalDefender
+
+extra_css:
+  - stylesheets/extra.css
+
+hooks:
+  - tools/hooks.py
+
+theme:
+  name: material
+  custom_dir: ../overrides
+  font:
+    text: Inter
+    code: JetBrains Mono
+  logo: assets/LogoWiki.png
+  favicon: assets/LogoWiki.png
+  icon:
+    repo: fontawesome/brands/github
+    admonition:
+      note: octicons/shield-check-16
+      tip: octicons/zap-16
+      warning: octicons/alert-16
+      danger: octicons/flame-16
+  features:
+    - navigation.indexes
+    - navigation.path
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.tooltips
+  palette:
+    - scheme: slate
+      media: "(prefers-color-scheme: dark)"
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      media: "(prefers-color-scheme: light)"
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - abbr
+  - admonition
+  - pymdownx.details
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.keys
+  - pymdownx.smartsymbols
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+      use_pygments: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      reconfigure_material: true
+      languages:
+        - locale: en
+          name: English
+          default: true
+        - locale: de
+          name: Deutsch
+        - locale: es
+          name: Español (España)
+        - locale: es-MX
+          name: Español (Latinoamérica)
+        - locale: fr
+          name: Français
+        - locale: id
+          name: Bahasa Indonesia
+        - locale: it
+          name: Italiano
+        - locale: ja
+          name: 日本語
+        - locale: ko
+          name: 한국어
+        - locale: pl
+          name: Polski
+        - locale: pt-BR
+          name: Português (Brasil)
+        - locale: ru
+          name: Русский
+        - locale: th
+          name: ไทย
+        - locale: tr
+          name: Türkçe
+        - locale: vi
+          name: Tiếng Việt
+        - locale: zh-Hans
+          name: 简体中文
+        - locale: zh-Hant
+          name: 繁體中文
+
+# The names of the pages come from their first heading, those of the sections from translations/*.json.
+nav:
+  - index.md
+  - Server:
+      - server/index.md
+      - server/installation.md
+      - server/first-steps.md
+      - server/settings.md
+      - server/commands.md
+      - server/roles.md
+      - server/moderation.md
+      - server/zones-and-rules.md
+      - server/events.md
+      - server/bases.md
+      - server/pal-templates.md
+      - server/summons.md
+      - server/import-rules.md
+      - server/logs-and-discord.md
+      - server/rcon.md
+      - server/files.md
+      - server/upgrade.md
+  - Client:
+      - client/index.md
+      - client/installation.md
+      - client/sign-in.md
+      - client/players.md
+      - client/map.md
+      - client/guilds.md
+      - client/creative.md
+      - client/moderation.md
+      - client/admins.md
+      - client/settings.md
+      - client/security.md
+  - REST API:
+      - api/index.md
+      - api/reading.md
+      - api/actions.md
+      - api/examples.md
+      - api/moving.md
+  - faq.md
+  - partnerships.md
+
+extra:
+  wiki: v2
+
+validation:
+  links:
+    anchors: warn
