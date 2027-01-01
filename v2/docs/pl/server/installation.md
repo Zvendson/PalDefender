@@ -1,6 +1,6 @@
 # Zainstaluj PalDefender
 
-Potrzebujesz dedykowanego serwera Palworld w systemie Windows lub 64-bitowym Linux. Jeśli dopiero go szukasz, zobacz naszego [partnera](../partnerships.md).
+Potrzebujesz dedykowanego serwera Palworld w systemie Windows lub 64-bitowym Linux.
 
 !!! warning "Wersja 2 jest w fazie beta"
     Może jeszcze zawierać błędy. Najpierw wypróbuj ją na kopii swojego serwera i napisz nam, co nie działa. Wersja stabilna to 1.10.2 i ma [własną wiki](https://ultimeit.github.io/PalDefender/).

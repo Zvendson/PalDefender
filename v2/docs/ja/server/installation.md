@@ -1,6 +1,6 @@
 # PalDefender をインストールする
 
-Windows または 64 ビット版 Linux で動く、Palworld の専用サーバーが必要です。まだサーバーを探している方は、私たちの[パートナー](../partnerships.md)をご覧ください。
+Windows または 64 ビット版 Linux で動く、Palworld の専用サーバーが必要です。
 
 !!! warning "バージョン 2 はベータ版です"
     まだ不具合がある可能性があります。まずサーバーのコピーで試し、動かないところをお知らせください。安定版は 1.10.2 で、[専用の Wiki](https://ultimeit.github.io/PalDefender/) があります。

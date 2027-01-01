@@ -2,7 +2,7 @@
 
 PalDefender 可在 Windows 专用服务器上运行，并且**自 v1.9.4 起也可原生运行在 Linux 专用服务器上**。在 Linux 上通过 Wine 或 Proton 运行 Windows 服务器和 PalDefender 的方式仍然可用。
 
-这里不介绍 Palworld 服务器本身的安装。我们建议使用 Qonzer 服务器，并按照这些[步骤](./Partnerships.md)操作。
+这里不介绍 Palworld 服务器本身的安装。
 
 ---
 

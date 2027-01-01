@@ -20,10 +20,6 @@ Version 2 adds roles, events, zones, stored bases and the optional **PalDefender
 
 PalDefender 1.X was originally created by [Ultimeit](https://github.com/Ultimeit). PalDefender 2.X is created by [Zvendson](https://github.com/Zvendson).
 
-## Servers at [Qonzer](https://qonzer.com/aff.php?aff=61) *(affiliate link)*
-
-Qonzer supports PalDefender out of the box. The promo code `PalDefender` takes 15% off for good, for new and existing customers. It works when you order a new server and cannot be added to an existing one later.
-
 ## Working on the wiki
 
 `v1` is the wiki of version 1.10.2, `v2` the one of version 2. Both are built into one site.

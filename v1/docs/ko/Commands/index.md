@@ -257,10 +257,10 @@
 
         **예제:**
         ```
-        /send msg steam_76500000000000000 Qonzer 할인 행사를 놓치지 마세요!
-        /send log steam_76500000000000000 Qonzer 할인 행사를 놓치지 마세요!
-        /send ilog steam_76500000000000000 Qonzer 할인 행사를 놓치지 마세요!
-        /send vilog steam_76500000000000000 Qonzer 할인 행사를 놓치지 마세요!
+        /send msg steam_76500000000000000 오늘 밤 이벤트를 놓치지 마세요!
+        /send log steam_76500000000000000 오늘 밤 이벤트를 놓치지 마세요!
+        /send ilog steam_76500000000000000 오늘 밤 이벤트를 놓치지 마세요!
+        /send vilog steam_76500000000000000 오늘 밤 이벤트를 놓치지 마세요!
         ```
 
     ??? info "/resetoilrig"

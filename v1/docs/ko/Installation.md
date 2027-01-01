@@ -2,7 +2,7 @@
 
 PalDefender는 Windows 전용 서버에서 실행되며, **v1.9.4부터는 Linux 전용 서버에서도 네이티브로 실행됩니다**. Linux에서 Wine 또는 Proton을 통해 Windows용 서버와 PalDefender를 실행하는 방법도 계속 사용할 수 있습니다.
 
-Palworld 서버 자체의 설치 방법은 여기서 다루지 않습니다. [할인 적용 안내](./Partnerships.md#permanent-discount)를 따라 Qonzer 서버를 이용하는 것을 권장합니다.
+Palworld 서버 자체의 설치 방법은 여기서 다루지 않습니다.
 
 ---
 

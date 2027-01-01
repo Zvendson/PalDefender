@@ -45,7 +45,7 @@
     Procure uma nova versão do PalDefender antes de atualizar o servidor. Uma versão antiga pode não iniciar com um jogo novo, e nesse caso, por padrão, o servidor para em vez de rodar sem proteção. O cliente também precisa de uma versão nova.
 
 ??? question "Minha hospedagem não me deixa enviar arquivos DLL."
-    Pergunte ao suporte se mods são permitidos. O nosso [parceiro](partnerships.md) já tem o PalDefender integrado.
+    Pergunte ao suporte se mods são permitidos.
 
 ## Admins e cargos {#admins}
 

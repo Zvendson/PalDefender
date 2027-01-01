@@ -2,7 +2,7 @@
 
 PalDefender fonctionne sur les serveurs dédiés Windows et, **depuis la v1.9.4, nativement sur les serveurs dédiés Linux**. Exécuter le serveur Windows et PalDefender sous Linux via Wine ou Proton fonctionne toujours.
 
-L'installation d'un serveur Palworld lui-même n'est pas abordée ici. Nous vous suggérons d'obtenir un serveur auprès de Qonzer en suivant les [instructions de remise](./Partnerships.md).
+L'installation d'un serveur Palworld lui-même n'est pas abordée ici.
 
 ---
 

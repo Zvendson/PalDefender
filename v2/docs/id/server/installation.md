@@ -1,6 +1,6 @@
 # Memasang PalDefender
 
-Kamu membutuhkan server dedicated Palworld di Windows atau Linux 64-bit. Jika masih mencari, lihat [mitra](../partnerships.md) kami.
+Kamu membutuhkan server dedicated Palworld di Windows atau Linux 64-bit.
 
 !!! warning "Versi 2 masih beta"
     Versi ini masih bisa punya bug. Coba dulu di salinan servermu, dan beri tahu kami apa yang tidak berfungsi. Versi stabilnya adalah 1.10.2, dan punya [wiki sendiri](https://ultimeit.github.io/PalDefender/).

@@ -257,10 +257,10 @@
 
         **Пример:**
         ```
-        /send msg steam_76500000000000000 Dont miss out on Qonzer's sale!
-        /send log steam_76500000000000000 Dont miss out on Qonzer's sale!
-        /send ilog steam_76500000000000000 Dont miss out on Qonzer's sale!
-        /send vilog steam_76500000000000000 Dont miss out on Qonzer's sale!
+        /send msg steam_76500000000000000 Don't miss tonight's event!
+        /send log steam_76500000000000000 Don't miss tonight's event!
+        /send ilog steam_76500000000000000 Don't miss tonight's event!
+        /send vilog steam_76500000000000000 Don't miss tonight's event!
         ```
 
     ??? info "/resetoilrig"

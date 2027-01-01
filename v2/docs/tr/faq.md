@@ -45,7 +45,7 @@
     Sunucuyu güncellemeden önce PalDefender'ın yeni bir sürümü olup olmadığına bakın. Eski bir sürüm yeni oyunla başlamayabilir; bu durumda sunucu varsayılan olarak korumasız çalışmak yerine durur. Client için de yeni bir sürüm gerekir.
 
 ??? question "Barındırma firmam DLL dosyası yüklememe izin vermiyor."
-    Destek ekibine modlara izin verip vermediklerini sorun. [İş ortağımızda](partnerships.md) PalDefender hazır olarak gelir.
+    Destek ekibine modlara izin verip vermediklerini sorun.
 
 ## Yöneticiler ve roller {#admins}
 

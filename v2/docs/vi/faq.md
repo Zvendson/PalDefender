@@ -45,7 +45,7 @@
     Hãy tìm phiên bản mới của PalDefender trước khi cập nhật máy chủ. Phiên bản cũ có thể không khởi động được với game mới, và theo mặc định, khi đó máy chủ sẽ dừng thay vì chạy mà không được bảo vệ. Client cũng cần phiên bản mới.
 
 ??? question "Nhà cung cấp máy chủ không cho tôi tải tệp DLL lên."
-    Hãy hỏi bộ phận hỗ trợ của họ xem có cho phép mod không. [Đối tác](partnerships.md) của chúng tôi có sẵn PalDefender.
+    Hãy hỏi bộ phận hỗ trợ của họ xem có cho phép mod không.
 
 ## Quản trị viên và vai trò {#admins}
 

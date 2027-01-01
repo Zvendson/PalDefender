@@ -1,6 +1,6 @@
 # 安裝 PalDefender
 
-你需要一台在 Windows 或 64 位元 Linux 上執行的 Palworld 專用伺服器。如果你還在找伺服器，請看看我們的[合作夥伴](../partnerships.md)。
+你需要一台在 Windows 或 64 位元 Linux 上執行的 Palworld 專用伺服器。
 
 !!! warning "版本 2 處於測試階段"
     它仍可能有錯誤。請先在伺服器的副本上試用，並告訴我們哪裡無法正常運作。穩定版是 1.10.2，它有[自己的 Wiki](https://ultimeit.github.io/PalDefender/)。

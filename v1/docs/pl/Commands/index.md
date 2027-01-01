@@ -257,10 +257,10 @@ W obecnej wersji dostępne są wyłącznie polecenia administratora i RCON.
 
         **Przykład:**
         ```
-        /send msg steam_76500000000000000 Nie przegap promocji Qonzer!
-        /send log steam_76500000000000000 Nie przegap promocji Qonzer!
-        /send ilog steam_76500000000000000 Nie przegap promocji Qonzer!
-        /send vilog steam_76500000000000000 Nie przegap promocji Qonzer!
+        /send msg steam_76500000000000000 Nie przegap dzisiejszego wydarzenia!
+        /send log steam_76500000000000000 Nie przegap dzisiejszego wydarzenia!
+        /send ilog steam_76500000000000000 Nie przegap dzisiejszego wydarzenia!
+        /send vilog steam_76500000000000000 Nie przegap dzisiejszego wydarzenia!
         ```
 
     ??? info "/resetoilrig"
