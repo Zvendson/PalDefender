@@ -8,7 +8,7 @@ PalDefender работает на выделенных серверах Windows 
 
 ## Windows
 
-1. Загрузите <span class="file">PalDefender_Windows.zip</span> из <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub Releases</a>.
+1. Загрузите <span class="file">PalDefender_Windows.zip</span> из <a href="https://github.com/Zvendson/PalDefender/releases/latest/" target="_blank">GitHub Releases</a>.
 2. Извлеките содержимое <span class="file">PalDefender_Windows.zip</span> (<span class="file">PalDefender.dll</span> и <span class="file">d3d9.dll</span>) и поместите его в подкаталог PalServer:
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. Ваша структура должна выглядеть так:
@@ -62,7 +62,7 @@ Palworld_Server/
     - Выделенный сервер Linux для **x86-64**. Сборка сервера для ARM64 не поддерживается.
     - `libcurl4` для heartbeat и вебхуков Discord, например `sudo apt install libcurl4` в Debian и Ubuntu. Без неё сервер и PalDefender всё равно работают, отключаются только эти две функции.
 
-1. Загрузите <span class="file">PalDefender_Linux.zip</span> из <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub Releases</a>.
+1. Загрузите <span class="file">PalDefender_Linux.zip</span> из <a href="https://github.com/Zvendson/PalDefender/releases/latest/" target="_blank">GitHub Releases</a>.
 2. Извлеките <span class="file">PalDefender.so</span> из <span class="file">PalDefender_Linux.zip</span> и поместите его в подкаталог PalServer:
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. Ваша структура должна выглядеть так:

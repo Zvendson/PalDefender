@@ -11,11 +11,11 @@ hide:
 PalDefender melindungi server dedicated Palworld dari cheat, exploit, dan crash. PalDefender memeriksa apa yang dilakukan pemain sebelum server menjalankannya. Sejak versi 2.0, kamu juga mendapat jendela admin di dalam game: PalDefender Client.
 
 !!! warning "Versi 2 masih beta"
-    Versi ini masih bisa punya bug. Coba dulu di salinan servermu, dan beri tahu kami apa yang tidak berfungsi. Versi stabilnya adalah 1.10.2, dan punya [wiki sendiri](https://ultimeit.github.io/PalDefender/).
+    Versi ini masih bisa punya bug. Coba dulu di salinan servermu, dan beri tahu kami apa yang tidak berfungsi. Versi stabilnya adalah 1.10.2, dan punya [wiki sendiri](https://zvendson.github.io/PalDefender/).
 
 [Siapkan server](server/installation.md){ .md-button .md-button--primary } [Pasang klien](client/installation.md){ .md-button } [FAQ](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![Diskon 30% untuk server Palworld dengan kode PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ Pemain tidak membutuhkan keduanya. Mereka bergabung seperti biasa, di semua plat
 
 Palworld dibuat oleh [Pocketpair, Inc.](https://www.pocketpair.jp/palworld) Terima kasih atas game yang luar biasa ini. PalDefender dibuat oleh penggemar dan bukan bagian dari Pocketpair.
 
-Menemukan kesalahan di wiki ini? Beri tahu kami di [Discord](https://discord.gg/bdTxPbwSEW) atau [GitHub](https://github.com/Ultimeit/PalDefender/issues).
+Menemukan kesalahan di wiki ini? Beri tahu kami di [Discord](https://discord.gg/bdTxPbwSEW) atau [GitHub](https://github.com/Zvendson/PalDefender/issues).

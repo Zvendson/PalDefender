@@ -2,7 +2,7 @@
 
 클라이언트는 내 게임에 넣는 파일 두 개입니다. 서버에는 PalDefender 2.0이 필요합니다.
 
-1. [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases)에서 `PalDefenderClient.zip`을 다운로드하세요.
+1. [GitHub Releases](https://github.com/Zvendson/PalDefender/releases)에서 `PalDefenderClient.zip`을 다운로드하세요.
 2. 게임을 종료하세요.
 3. `d3d9.dll`과 `PalDefenderClient.dll`을 게임 폴더에 넣으세요:
 

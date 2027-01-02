@@ -11,11 +11,11 @@ hide:
 PalDefender protects dedicated Palworld servers from cheats, exploits and crashes. It checks what players do before the server does it. Since version 2.0 it also gives you an admin window inside the game: the PalDefender Client.
 
 !!! warning "Version 2 is in beta"
-    It can still have bugs. Try it on a copy of your server first, and tell us what does not work. The stable version is 1.10.2, and it has [its own wiki](https://ultimeit.github.io/PalDefender/).
+    It can still have bugs. Try it on a copy of your server first, and tell us what does not work. The stable version is 1.10.2, and it has [its own wiki](https://zvendson.github.io/PalDefender/).
 
 [Set up a server](server/installation.md){ .md-button .md-button--primary } [Install the client](client/installation.md){ .md-button } [FAQ](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![30% off Palworld servers with the code PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ Players need neither of the two. They join as always, on every platform.
 
 Palworld is made by [Pocketpair, Inc.](https://www.pocketpair.jp/palworld) Thank you for this wonderful game. PalDefender is made by fans and is not part of Pocketpair.
 
-Found a mistake in this wiki? Tell us on [Discord](https://discord.gg/bdTxPbwSEW) or [GitHub](https://github.com/Ultimeit/PalDefender/issues).
+Found a mistake in this wiki? Tell us on [Discord](https://discord.gg/bdTxPbwSEW) or [GitHub](https://github.com/Zvendson/PalDefender/issues).

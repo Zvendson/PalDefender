@@ -110,7 +110,7 @@ RCON не имеет внутриигрового персонажа, поэто
 <details><summary style="font-size:16px">Как сообщить о сбоях?</summary>
 
 <p>
-Отправьте следующие файлы в раздел проблем <a href="https://github.com/Ultimeit/PalDefender/issues" target="_blank"></a>:
+Отправьте следующие файлы в раздел проблем <a href="https://github.com/Zvendson/PalDefender/issues" target="_blank"></a>:
 <ul>
   <li><span class="path-partial">.../Pal/Saved/Crashes/&lt;random numbers&gt;/</span><span class="file-partial">CrashContext.runtime-xml</span>
   <li><span class="path-partial">.../Pal/Binaries/Win64/PalDefender/Logs/</span><span class="file-partial">&lt;recent logs&gt;</span>

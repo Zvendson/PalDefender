@@ -3,9 +3,9 @@
 Você precisa de um servidor dedicado de Palworld no Windows ou no Linux de 64 bits. Se ainda está procurando um, veja o nosso [parceiro](../partnerships.md).
 
 !!! warning "A versão 2 está em beta"
-    Ela ainda pode ter bugs. Teste primeiro em uma cópia do seu servidor e conte para nós o que não funciona. A versão estável é a 1.10.2 e tem [sua própria wiki](https://ultimeit.github.io/PalDefender/).
+    Ela ainda pode ter bugs. Teste primeiro em uma cópia do seu servidor e conte para nós o que não funciona. A versão estável é a 1.10.2 e tem [sua própria wiki](https://zvendson.github.io/PalDefender/).
 
-Baixe o beta mais recente da versão 2 em [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases).
+Baixe o beta mais recente da versão 2 em [GitHub Releases](https://github.com/Zvendson/PalDefender/releases).
 
 ## Windows {#windows}
 

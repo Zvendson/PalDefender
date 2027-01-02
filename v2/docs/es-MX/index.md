@@ -11,11 +11,11 @@ hide:
 PalDefender protege los servidores dedicados de Palworld contra trampas, exploits y caídas. Revisa lo que hacen los jugadores antes de que el servidor lo haga. Desde la versión 2.0 también te da una ventana de administración dentro del juego: el PalDefender Client.
 
 !!! warning "La versión 2 está en beta"
-    Todavía puede tener errores. Pruébala primero en una copia de tu servidor y cuéntanos qué no funciona. La versión estable es la 1.10.2 y tiene [su propia wiki](https://ultimeit.github.io/PalDefender/).
+    Todavía puede tener errores. Pruébala primero en una copia de tu servidor y cuéntanos qué no funciona. La versión estable es la 1.10.2 y tiene [su propia wiki](https://zvendson.github.io/PalDefender/).
 
 [Configura un servidor](server/installation.md){ .md-button .md-button--primary } [Instala el cliente](client/installation.md){ .md-button } [Preguntas frecuentes](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![30 % de descuento en servidores de Palworld con el código PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ Los jugadores no necesitan ninguna de las dos. Entran como siempre, en todas las
 
 Palworld es obra de [Pocketpair, Inc.](https://www.pocketpair.jp/palworld) Gracias por este juego maravilloso. PalDefender está hecho por fans y no forma parte de Pocketpair.
 
-¿Encontraste un error en esta wiki? Dínoslo en [Discord](https://discord.gg/bdTxPbwSEW) o [GitHub](https://github.com/Ultimeit/PalDefender/issues).
+¿Encontraste un error en esta wiki? Dínoslo en [Discord](https://discord.gg/bdTxPbwSEW) o [GitHub](https://github.com/Zvendson/PalDefender/issues).

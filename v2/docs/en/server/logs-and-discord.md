@@ -49,4 +49,4 @@ The [others](settings.md#webhooks) need nothing more. Nothing arrives? The log s
 
 PalDefender writes a folder to `PalDefender/Crashes` with a `Report.txt`: what crashed, the versions, the loaded mods and the last lines of the log. Ids of players, IP addresses and passwords are left out.
 
-For help, send `Report.txt` on [Discord](https://discord.gg/bdTxPbwSEW) or [GitHub](https://github.com/Ultimeit/PalDefender/issues). `Dump.dmp` is a piece of the server's memory. Send it only to people you trust.
+For help, send `Report.txt` on [Discord](https://discord.gg/bdTxPbwSEW) or [GitHub](https://github.com/Zvendson/PalDefender/issues). `Dump.dmp` is a piece of the server's memory. Send it only to people you trust.

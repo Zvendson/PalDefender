@@ -11,11 +11,11 @@ hide:
 PalDefender 保护 Palworld 专用服务器免受作弊、漏洞利用和崩溃的影响。它会在服务器执行玩家的操作之前先进行检查。从 2.0 版本起，它还提供游戏内的管理员窗口：PalDefender Client。
 
 !!! warning "版本 2 处于测试阶段"
-    它仍可能存在错误。请先在服务器的副本上试用，并告诉我们哪些地方不能正常工作。稳定版是 1.10.2，它有[自己的 Wiki](https://ultimeit.github.io/PalDefender/)。
+    它仍可能存在错误。请先在服务器的副本上试用，并告诉我们哪些地方不能正常工作。稳定版是 1.10.2，它有[自己的 Wiki](https://zvendson.github.io/PalDefender/)。
 
 [搭建服务器](server/installation.md){ .md-button .md-button--primary } [安装客户端](client/installation.md){ .md-button } [常见问题](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![使用优惠码 PALDEFENDER，Palworld 服务器立减 30%](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ PalDefender 保护 Palworld 专用服务器免受作弊、漏洞利用和崩溃�
 
 Palworld 由 [Pocketpair, Inc.](https://www.pocketpair.jp/palworld) 制作。感谢他们带来这款精彩的游戏。PalDefender 由粉丝制作，与 Pocketpair 没有隶属关系。
 
-发现这个 Wiki 中有错误？请在 [Discord](https://discord.gg/bdTxPbwSEW) 或 [GitHub](https://github.com/Ultimeit/PalDefender/issues) 上告诉我们。
+发现这个 Wiki 中有错误？请在 [Discord](https://discord.gg/bdTxPbwSEW) 或 [GitHub](https://github.com/Zvendson/PalDefender/issues) 上告诉我们。

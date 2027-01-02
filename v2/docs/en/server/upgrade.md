@@ -39,4 +39,4 @@ The old addresses are gone. Each has a new one, see [moving from version 1](../a
 
 ## Going back
 
-Stop the server, put the old files and your copy of the folder `PalDefender` back, and start it. The [wiki of version 1](https://ultimeit.github.io/PalDefender/) stays online.
+Stop the server, put the old files and your copy of the folder `PalDefender` back, and start it. The [wiki of version 1](https://zvendson.github.io/PalDefender/) stays online.

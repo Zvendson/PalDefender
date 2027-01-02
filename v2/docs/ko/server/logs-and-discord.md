@@ -49,4 +49,4 @@ PalDefender는 내 Discord의 채널에 글을 쓸 수 있습니다.
 
 PalDefender가 `PalDefender/Crashes`에 폴더를 만들고 `Report.txt`를 넣습니다. 무엇이 크래시되었는지, 버전, 불러온 모드, 로그의 마지막 줄이 들어 있습니다. 플레이어의 ID, IP 주소, 비밀번호는 제외합니다.
 
-도움이 필요하면 [Discord](https://discord.gg/bdTxPbwSEW)나 [GitHub](https://github.com/Ultimeit/PalDefender/issues)로 `Report.txt`를 보내 주세요. `Dump.dmp`는 서버 메모리의 일부입니다. 믿을 수 있는 사람에게만 보내세요.
+도움이 필요하면 [Discord](https://discord.gg/bdTxPbwSEW)나 [GitHub](https://github.com/Zvendson/PalDefender/issues)로 `Report.txt`를 보내 주세요. `Dump.dmp`는 서버 메모리의 일부입니다. 믿을 수 있는 사람에게만 보내세요.

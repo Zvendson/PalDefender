@@ -2,7 +2,7 @@
 
 O cliente são dois arquivos para o seu próprio jogo. O servidor precisa do PalDefender 2.0.
 
-1. Baixe `PalDefenderClient.zip` em [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases).
+1. Baixe `PalDefenderClient.zip` em [GitHub Releases](https://github.com/Zvendson/PalDefender/releases).
 2. Feche o jogo.
 3. Coloque `d3d9.dll` e `PalDefenderClient.dll` na pasta do jogo:
 

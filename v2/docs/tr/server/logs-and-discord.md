@@ -49,4 +49,4 @@ PalDefender, Discord sunucunuzun kanallarına yazabilir.
 
 PalDefender, `PalDefender/Crashes` içine `Report.txt` dosyasını içeren bir klasör yazar: neyin çöktüğü, sürümler, yüklü modlar ve günlüğün son satırları. Oyuncu kimlikleri, IP adresleri ve şifreler yazılmaz.
 
-Yardım için `Report.txt` dosyasını [Discord](https://discord.gg/bdTxPbwSEW) veya [GitHub](https://github.com/Ultimeit/PalDefender/issues) üzerinden gönderin. `Dump.dmp`, sunucunun belleğinin bir parçasıdır. Onu yalnızca güvendiğiniz kişilere gönderin.
+Yardım için `Report.txt` dosyasını [Discord](https://discord.gg/bdTxPbwSEW) veya [GitHub](https://github.com/Zvendson/PalDefender/issues) üzerinden gönderin. `Dump.dmp`, sunucunun belleğinin bir parçasıdır. Onu yalnızca güvendiğiniz kişilere gönderin.

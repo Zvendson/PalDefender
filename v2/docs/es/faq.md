@@ -153,4 +153,4 @@
     En nuestro [Discord](https://discord.gg/bdTxPbwSEW). Dinos las versiones de PalDefender y del juego, qué has hecho y qué ha pasado, y adjunta el archivo más reciente de `PalDefender/Logs`.
 
 ??? question "¿Dónde informo de un error o de una trampa nueva?"
-    En [GitHub](https://github.com/Ultimeit/PalDefender/issues). Si otros pudieran aprovecharse, escribe mejor en privado a un moderador en Discord.
+    En [GitHub](https://github.com/Zvendson/PalDefender/issues). Si otros pudieran aprovecharse, escribe mejor en privado a un moderador en Discord.

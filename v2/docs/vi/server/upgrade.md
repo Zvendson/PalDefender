@@ -39,4 +39,4 @@ Các địa chỉ cũ không còn nữa. Mỗi địa chỉ có một địa ch�
 
 ## Quay lại phiên bản cũ {#going-back}
 
-Dừng máy chủ, đặt lại các tệp cũ và bản sao thư mục `PalDefender` của bạn, rồi khởi động. [Wiki của phiên bản 1](https://ultimeit.github.io/PalDefender/) vẫn trực tuyến.
+Dừng máy chủ, đặt lại các tệp cũ và bản sao thư mục `PalDefender` của bạn, rồi khởi động. [Wiki của phiên bản 1](https://zvendson.github.io/PalDefender/) vẫn trực tuyến.

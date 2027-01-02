@@ -11,11 +11,11 @@ hide:
 PalDefender は、Palworld の専用サーバーをチート、不正行為、クラッシュから守ります。プレイヤーの操作を、サーバーが実行する前に確認します。バージョン 2.0 からは、ゲーム内の管理ウィンドウ「PalDefender Client」も使えます。
 
 !!! warning "バージョン 2 はベータ版です"
-    まだ不具合がある可能性があります。まずサーバーのコピーで試し、動かないところをお知らせください。安定版は 1.10.2 で、[専用の Wiki](https://ultimeit.github.io/PalDefender/) があります。
+    まだ不具合がある可能性があります。まずサーバーのコピーで試し、動かないところをお知らせください。安定版は 1.10.2 で、[専用の Wiki](https://zvendson.github.io/PalDefender/) があります。
 
 [サーバーを準備する](server/installation.md){ .md-button .md-button--primary } [クライアントをインストールする](client/installation.md){ .md-button } [よくある質問](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![コード PALDEFENDER で Palworld サーバーが 30% オフ](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ PalDefender は、Palworld の専用サーバーをチート、不正行為、�
 
 Palworld は [Pocketpair, Inc.](https://www.pocketpair.jp/palworld) の作品です。すばらしいゲームをありがとうございます。PalDefender はファンが作ったもので、Pocketpair とは関係ありません。
 
-この Wiki に間違いを見つけたら、[Discord](https://discord.gg/bdTxPbwSEW) か [GitHub](https://github.com/Ultimeit/PalDefender/issues) で教えてください。
+この Wiki に間違いを見つけたら、[Discord](https://discord.gg/bdTxPbwSEW) か [GitHub](https://github.com/Zvendson/PalDefender/issues) で教えてください。

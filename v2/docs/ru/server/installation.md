@@ -3,9 +3,9 @@
 Нужен выделенный сервер Palworld на Windows или 64-битном Linux. Если вы ещё ищете сервер, посмотрите на нашего [партнёра](../partnerships.md).
 
 !!! warning "Версия 2 — это бета"
-    В ней ещё могут быть ошибки. Сначала попробуйте её на копии своего сервера и расскажите нам, что не работает. Стабильная версия — 1.10.2, и у неё есть [своя вики](https://ultimeit.github.io/PalDefender/).
+    В ней ещё могут быть ошибки. Сначала попробуйте её на копии своего сервера и расскажите нам, что не работает. Стабильная версия — 1.10.2, и у неё есть [своя вики](https://zvendson.github.io/PalDefender/).
 
-Скачайте последнюю бету версии 2 на [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases).
+Скачайте последнюю бету версии 2 на [GitHub Releases](https://github.com/Zvendson/PalDefender/releases).
 
 ## Windows {#windows}
 

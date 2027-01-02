@@ -153,4 +153,4 @@
     Di [Discord](https://discord.gg/bdTxPbwSEW) kami. Sebutkan versi PalDefender dan game, apa yang kamu lakukan dan apa yang terjadi, lalu sertakan berkas terbaru dari `PalDefender/Logs`.
 
 ??? question "Di mana aku melaporkan kesalahan atau cheat baru?"
-    Di [GitHub](https://github.com/Ultimeit/PalDefender/issues). Jika orang lain bisa menyalahgunakannya, sebaiknya tulis pesan pribadi kepada moderator di Discord.
+    Di [GitHub](https://github.com/Zvendson/PalDefender/issues). Jika orang lain bisa menyalahgunakannya, sebaiknya tulis pesan pribadi kepada moderator di Discord.

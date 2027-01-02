@@ -2,7 +2,7 @@
 
 Klien terdiri dari dua berkas untuk game-mu sendiri. Server membutuhkan PalDefender 2.0.
 
-1. Unduh `PalDefenderClient.zip` dari [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases).
+1. Unduh `PalDefenderClient.zip` dari [GitHub Releases](https://github.com/Zvendson/PalDefender/releases).
 2. Tutup game.
 3. Taruh `d3d9.dll` dan `PalDefenderClient.dll` ke folder game:
 

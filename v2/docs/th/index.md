@@ -11,11 +11,11 @@ hide:
 PalDefender ปกป้องเซิร์ฟเวอร์เฉพาะของ Palworld จากการโกง ช่องโหว่ และการแครช โดยตรวจสอบสิ่งที่ผู้เล่นทำก่อนที่เซิร์ฟเวอร์จะทำตาม ตั้งแต่เวอร์ชัน 2.0 ยังมีหน้าต่างแอดมินภายในเกมด้วย นั่นคือ PalDefender Client
 
 !!! warning "เวอร์ชัน 2 ยังเป็นเบต้า"
-    อาจยังมีบั๊กอยู่ ลองใช้กับสำเนาของเซิร์ฟเวอร์ก่อน แล้วบอกเราว่าอะไรไม่ทำงาน เวอร์ชันเสถียรคือ 1.10.2 ซึ่งมี[วิกิของตัวเอง](https://ultimeit.github.io/PalDefender/)
+    อาจยังมีบั๊กอยู่ ลองใช้กับสำเนาของเซิร์ฟเวอร์ก่อน แล้วบอกเราว่าอะไรไม่ทำงาน เวอร์ชันเสถียรคือ 1.10.2 ซึ่งมี[วิกิของตัวเอง](https://zvendson.github.io/PalDefender/)
 
 [ติดตั้งบนเซิร์ฟเวอร์](server/installation.md){ .md-button .md-button--primary } [ติดตั้ง PalDefender Client](client/installation.md){ .md-button } [คำถามที่พบบ่อย](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![ลด 30% สำหรับเซิร์ฟเวอร์ Palworld ด้วยโค้ด PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ PalDefender ปกป้องเซิร์ฟเวอร์เฉพาะ�
 
 Palworld สร้างโดย [Pocketpair, Inc.](https://www.pocketpair.jp/palworld) ขอบคุณสำหรับเกมที่ยอดเยี่ยมนี้ PalDefender สร้างโดยแฟนเกมและไม่ได้เป็นส่วนหนึ่งของ Pocketpair
 
-พบข้อผิดพลาดในวิกินี้หรือไม่ แจ้งเราได้ที่ [Discord](https://discord.gg/bdTxPbwSEW) หรือ [GitHub](https://github.com/Ultimeit/PalDefender/issues)
+พบข้อผิดพลาดในวิกินี้หรือไม่ แจ้งเราได้ที่ [Discord](https://discord.gg/bdTxPbwSEW) หรือ [GitHub](https://github.com/Zvendson/PalDefender/issues)

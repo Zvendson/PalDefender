@@ -2,7 +2,7 @@
 
 Client 是放進你自己遊戲裡的兩個檔案。伺服器需要 PalDefender 2.0。
 
-1. 從 [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases) 下載 `PalDefenderClient.zip`。
+1. 從 [GitHub Releases](https://github.com/Zvendson/PalDefender/releases) 下載 `PalDefenderClient.zip`。
 2. 關閉遊戲。
 3. 把 `d3d9.dll` 和 `PalDefenderClient.dll` 放進遊戲的資料夾：
 

@@ -1,10 +1,10 @@
 site_name: PalDefender 2 Wiki
 site_author: "Zvend"
 site_description: "PalDefender: protection and an admin window for dedicated Palworld servers"
-site_url: https://ultimeit.github.io/PalDefender/v2/
+site_url: https://zvendson.github.io/PalDefender/v2/
 use_directory_urls: true
-repo_url: https://github.com/Ultimeit/PalDefender
-repo_name: Ultimeit/PalDefender
+repo_url: https://github.com/Zvendson/PalDefender
+repo_name: Zvendson/PalDefender
 
 extra_css:
   - stylesheets/extra.css

@@ -8,7 +8,7 @@ Die Installation des Palworld-Servers selbst wird hier nicht behandelt. Suchst d
 
 ## Windows
 
-1. Lade <span class="file">PalDefender_Windows.zip</span> von <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> herunter.
+1. Lade <span class="file">PalDefender_Windows.zip</span> von <a href="https://github.com/Zvendson/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> herunter.
 2. Entpacke den Inhalt von <span class="file">PalDefender_Windows.zip</span> (<span class="file">PalDefender.dll</span> und <span class="file">d3d9.dll</span>) und lege ihn in dein PalServer-Unterverzeichnis:
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. Deine Struktur sollte so aussehen:
@@ -62,7 +62,7 @@ Palworld_Server/
     - Der **x86-64**-Linux-Dedicated-Server. Der ARM64-Build des Servers wird nicht unterstützt.
     - `libcurl4` für den Heartbeat und die Discord-Webhooks, z. B. `sudo apt install libcurl4` unter Debian und Ubuntu. Ohne `libcurl4` laufen Server und PalDefender trotzdem, nur diese beiden Funktionen bleiben aus.
 
-1. Lade <span class="file">PalDefender_Linux.zip</span> von <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> herunter.
+1. Lade <span class="file">PalDefender_Linux.zip</span> von <a href="https://github.com/Zvendson/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> herunter.
 2. Entpacke <span class="file">PalDefender.so</span> aus <span class="file">PalDefender_Linux.zip</span> und lege die Datei in dein PalServer-Unterverzeichnis:
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. Deine Struktur sollte so aussehen:

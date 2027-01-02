@@ -153,4 +153,4 @@
     ที่ [Discord](https://discord.gg/bdTxPbwSEW) ของเรา บอกเวอร์ชันของ PalDefender และเกม คุณทำอะไรและเกิดอะไรขึ้น พร้อมแนบไฟล์ล่าสุดจาก `PalDefender/Logs`
 
 ??? question "แจ้งข้อผิดพลาดหรือวิธีโกงใหม่ได้ที่ไหน"
-    ที่ [GitHub](https://github.com/Ultimeit/PalDefender/issues) ถ้าคนอื่นอาจนำไปใช้ในทางที่ผิด ให้ส่งข้อความส่วนตัวถึงผู้ดูแลใน Discord แทน
+    ที่ [GitHub](https://github.com/Zvendson/PalDefender/issues) ถ้าคนอื่นอาจนำไปใช้ในทางที่ผิด ให้ส่งข้อความส่วนตัวถึงผู้ดูแลใน Discord แทน

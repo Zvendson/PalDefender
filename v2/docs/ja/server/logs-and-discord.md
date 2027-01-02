@@ -49,4 +49,4 @@ PalDefender は、自分の Discord のチャンネルにメッセージを送�
 
 PalDefender は `PalDefender/Crashes` にフォルダーを作り、`Report.txt` を保存します。内容は、クラッシュした箇所、バージョン、読み込まれた MOD、ログの最後の数行です。プレイヤーの ID、IP アドレス、パスワードは含まれません。
 
-助けが必要なときは、[Discord](https://discord.gg/bdTxPbwSEW) か [GitHub](https://github.com/Ultimeit/PalDefender/issues) に `Report.txt` を送ってください。`Dump.dmp` はサーバーのメモリーの一部です。信頼できる相手にだけ送ってください。
+助けが必要なときは、[Discord](https://discord.gg/bdTxPbwSEW) か [GitHub](https://github.com/Zvendson/PalDefender/issues) に `Report.txt` を送ってください。`Dump.dmp` はサーバーのメモリーの一部です。信頼できる相手にだけ送ってください。

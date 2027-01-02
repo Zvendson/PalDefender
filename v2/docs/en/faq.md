@@ -153,4 +153,4 @@
     On our [Discord](https://discord.gg/bdTxPbwSEW). Tell us the versions of PalDefender and the game, what you did and what happened, and add the newest file from `PalDefender/Logs`.
 
 ??? question "Where do I report a mistake or a new cheat?"
-    On [GitHub](https://github.com/Ultimeit/PalDefender/issues). If others could abuse it, write to a moderator on Discord in private instead.
+    On [GitHub](https://github.com/Zvendson/PalDefender/issues). If others could abuse it, write to a moderator on Discord in private instead.

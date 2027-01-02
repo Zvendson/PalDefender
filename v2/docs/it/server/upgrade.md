@@ -39,4 +39,4 @@ I vecchi indirizzi non esistono più. Ognuno ne ha uno nuovo, vedi [passare dall
 
 ## Tornare indietro {#going-back}
 
-Ferma il server, rimetti i vecchi file e la tua copia della cartella `PalDefender`, e avvialo. La [wiki della versione 1](https://ultimeit.github.io/PalDefender/) resta online.
+Ferma il server, rimetti i vecchi file e la tua copia della cartella `PalDefender`, e avvialo. La [wiki della versione 1](https://zvendson.github.io/PalDefender/) resta online.

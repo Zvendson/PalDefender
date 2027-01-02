@@ -49,4 +49,4 @@ Los [demás](settings.md#webhooks) no necesitan nada más. ¿No llega nada? El r
 
 PalDefender escribe una carpeta en `PalDefender/Crashes` con un `Report.txt`: qué ha fallado, las versiones, los mods cargados y las últimas líneas del registro. No incluye ids de jugadores, direcciones IP ni contraseñas.
 
-Si necesitas ayuda, envía `Report.txt` en [Discord](https://discord.gg/bdTxPbwSEW) o [GitHub](https://github.com/Ultimeit/PalDefender/issues). `Dump.dmp` es un trozo de la memoria del servidor. Envíalo solo a personas de confianza.
+Si necesitas ayuda, envía `Report.txt` en [Discord](https://discord.gg/bdTxPbwSEW) o [GitHub](https://github.com/Zvendson/PalDefender/issues). `Dump.dmp` es un trozo de la memoria del servidor. Envíalo solo a personas de confianza.

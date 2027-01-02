@@ -11,11 +11,11 @@ hide:
 PalDefender, özel Palworld sunucularını hilelerden, açıklardan ve çökmelerden korur. Oyuncuların yaptıklarını, sunucu uygulamadan önce denetler. 2.0 sürümünden beri size oyunun içinde bir yönetici penceresi de sunar: PalDefender Client.
 
 !!! warning "Sürüm 2 beta aşamasında"
-    Hâlâ hatalar içerebilir. Önce sunucunuzun bir kopyasında deneyin ve neyin çalışmadığını bize bildirin. Kararlı sürüm 1.10.2'dir ve [kendi wikisi](https://ultimeit.github.io/PalDefender/) vardır.
+    Hâlâ hatalar içerebilir. Önce sunucunuzun bir kopyasında deneyin ve neyin çalışmadığını bize bildirin. Kararlı sürüm 1.10.2'dir ve [kendi wikisi](https://zvendson.github.io/PalDefender/) vardır.
 
 [Sunucu kurun](server/installation.md){ .md-button .md-button--primary } [Client'ı kurun](client/installation.md){ .md-button } [SSS](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![PALDEFENDER koduyla Palworld sunucularında %30 indirim](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ Oyuncuların ikisine de ihtiyacı yoktur. Her platformda her zamanki gibi katıl
 
 Palworld, [Pocketpair, Inc.](https://www.pocketpair.jp/palworld) tarafından geliştirilir. Bu harika oyun için teşekkür ederiz. PalDefender hayranlar tarafından yapılır ve Pocketpair'in bir parçası değildir.
 
-Bu wikide bir hata mı buldunuz? Bize [Discord](https://discord.gg/bdTxPbwSEW) veya [GitHub](https://github.com/Ultimeit/PalDefender/issues) üzerinden bildirin.
+Bu wikide bir hata mı buldunuz? Bize [Discord](https://discord.gg/bdTxPbwSEW) veya [GitHub](https://github.com/Zvendson/PalDefender/issues) üzerinden bildirin.

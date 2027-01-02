@@ -39,4 +39,4 @@ Eski adresler artık yok. Her birinin yenisi vardır, [sürüm 1'den geçiş](..
 
 ## Geri dönme {#going-back}
 
-Sunucuyu durdurun, eski dosyaları ve `PalDefender` klasörünün kopyasını geri koyun ve sunucuyu başlatın. [Sürüm 1 wikisi](https://ultimeit.github.io/PalDefender/) çevrimiçi kalır.
+Sunucuyu durdurun, eski dosyaları ve `PalDefender` klasörünün kopyasını geri koyun ve sunucuyu başlatın. [Sürüm 1 wikisi](https://zvendson.github.io/PalDefender/) çevrimiçi kalır.

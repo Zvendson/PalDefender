@@ -153,4 +153,4 @@
     저희 [Discord](https://discord.gg/bdTxPbwSEW)에서 받을 수 있습니다. PalDefender와 게임의 버전, 무엇을 했고 어떤 일이 일어났는지 알려 주시고, `PalDefender/Logs`의 최신 파일을 첨부해 주세요.
 
 ??? question "오류나 새로운 치트는 어디에 신고하나요?"
-    [GitHub](https://github.com/Ultimeit/PalDefender/issues)에 신고하세요. 다른 사람이 악용할 수 있는 내용이라면 대신 Discord에서 운영자에게 비공개로 알려 주세요.
+    [GitHub](https://github.com/Zvendson/PalDefender/issues)에 신고하세요. 다른 사람이 악용할 수 있는 내용이라면 대신 Discord에서 운영자에게 비공개로 알려 주세요.

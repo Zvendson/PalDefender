@@ -110,7 +110,7 @@ Nutze bitte Windows Terminal oder eine Alternative mit guter Unicode-Unterstuetz
 <details><summary style="font-size:16px">Wie kann ich Abstuerze melden?</summary>
 
 <p>
-Sende folgende Dateien im <a href="https://github.com/Ultimeit/PalDefender/issues" target="_blank">Issue-Bereich</a>:
+Sende folgende Dateien im <a href="https://github.com/Zvendson/PalDefender/issues" target="_blank">Issue-Bereich</a>:
 <ul>
   <li><span class="path-partial">.../Pal/Saved/Crashes/&lt;random numbers&gt;/</span><span class="file-partial">CrashContext.runtime-xml</span>
   <li><span class="path-partial">.../Pal/Binaries/Win64/PalDefender/Logs/</span><span class="file-partial">&lt;recent logs&gt;</span>

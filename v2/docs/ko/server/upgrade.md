@@ -39,4 +39,4 @@ PalDefender 2.0은 버전 1.10의 설정, 차단 목록, 화이트리스트, 템
 
 ## 이전 버전으로 돌아가기 {#going-back}
 
-서버를 중지하고, 이전 파일과 복사해 둔 `PalDefender` 폴더를 되돌려 놓은 다음 시작하세요. [버전 1의 위키](https://ultimeit.github.io/PalDefender/)는 계속 온라인으로 볼 수 있습니다.
+서버를 중지하고, 이전 파일과 복사해 둔 `PalDefender` 폴더를 되돌려 놓은 다음 시작하세요. [버전 1의 위키](https://zvendson.github.io/PalDefender/)는 계속 온라인으로 볼 수 있습니다.

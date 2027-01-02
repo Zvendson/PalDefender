@@ -49,4 +49,4 @@ PalDefender может писать в каналы вашего Discord.
 
 PalDefender создаёт в `PalDefender/Crashes` папку с файлом `Report.txt`: что упало, версии, загруженные моды и последние строки лога. Id игроков, IP-адреса и пароли туда не попадают.
 
-Чтобы получить помощь, отправьте `Report.txt` в [Discord](https://discord.gg/bdTxPbwSEW) или на [GitHub](https://github.com/Ultimeit/PalDefender/issues). `Dump.dmp` — это часть памяти сервера. Отправляйте его только тем, кому доверяете.
+Чтобы получить помощь, отправьте `Report.txt` в [Discord](https://discord.gg/bdTxPbwSEW) или на [GitHub](https://github.com/Zvendson/PalDefender/issues). `Dump.dmp` — это часть памяти сервера. Отправляйте его только тем, кому доверяете.

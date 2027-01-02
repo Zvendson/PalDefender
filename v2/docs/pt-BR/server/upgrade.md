@@ -39,4 +39,4 @@ Os endereços antigos não existem mais. Cada um tem um novo, veja [migrar da ve
 
 ## Voltar à versão anterior {#going-back}
 
-Pare o servidor, coloque de volta os arquivos antigos e a sua cópia da pasta `PalDefender`, e inicie-o. A [wiki da versão 1](https://ultimeit.github.io/PalDefender/) continua no ar.
+Pare o servidor, coloque de volta os arquivos antigos e a sua cópia da pasta `PalDefender`, e inicie-o. A [wiki da versão 1](https://zvendson.github.io/PalDefender/) continua no ar.

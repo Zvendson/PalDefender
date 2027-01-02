@@ -2,7 +2,7 @@
 
 Client gồm hai tệp dành cho game của chính bạn. Máy chủ cần có PalDefender 2.0.
 
-1. Tải `PalDefenderClient.zip` từ [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases).
+1. Tải `PalDefenderClient.zip` từ [GitHub Releases](https://github.com/Zvendson/PalDefender/releases).
 2. Đóng game.
 3. Đặt `d3d9.dll` và `PalDefenderClient.dll` vào thư mục của game:
 

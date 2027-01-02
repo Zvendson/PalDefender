@@ -39,4 +39,4 @@ Starych adresów już nie ma. Każdy ma nowy odpowiednik, zobacz [przejście z w
 
 ## Powrót {#going-back}
 
-Zatrzymaj serwer, przywróć stare pliki i swoją kopię folderu `PalDefender`, a potem uruchom serwer. [Wiki wersji 1](https://ultimeit.github.io/PalDefender/) nadal jest dostępna online.
+Zatrzymaj serwer, przywróć stare pliki i swoją kopię folderu `PalDefender`, a potem uruchom serwer. [Wiki wersji 1](https://zvendson.github.io/PalDefender/) nadal jest dostępna online.

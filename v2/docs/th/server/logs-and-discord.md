@@ -49,4 +49,4 @@ PalDefender เขียนข้อความลงในช่อง Discord
 
 PalDefender สร้างโฟลเดอร์ใน `PalDefender/Crashes` พร้อมไฟล์ `Report.txt` ซึ่งบอกว่าอะไรแครช เวอร์ชันต่าง ๆ ม็อดที่โหลดอยู่ และบรรทัดสุดท้ายของล็อก โดยตัด id ของผู้เล่น, IP address และรหัสผ่านออก
 
-ถ้าต้องการความช่วยเหลือ ให้ส่ง `Report.txt` ทาง [Discord](https://discord.gg/bdTxPbwSEW) หรือ [GitHub](https://github.com/Ultimeit/PalDefender/issues) ส่วน `Dump.dmp` คือส่วนหนึ่งของหน่วยความจำของเซิร์ฟเวอร์ ให้ส่งเฉพาะคนที่คุณไว้ใจ
+ถ้าต้องการความช่วยเหลือ ให้ส่ง `Report.txt` ทาง [Discord](https://discord.gg/bdTxPbwSEW) หรือ [GitHub](https://github.com/Zvendson/PalDefender/issues) ส่วน `Dump.dmp` คือส่วนหนึ่งของหน่วยความจำของเซิร์ฟเวอร์ ให้ส่งเฉพาะคนที่คุณไว้ใจ

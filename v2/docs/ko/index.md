@@ -11,11 +11,11 @@ hide:
 PalDefender는 Palworld 전용 서버를 치트, 버그 악용, 크래시로부터 보호합니다. 플레이어가 하는 일을 서버가 실행하기 전에 검사합니다. 버전 2.0부터는 게임 안에서 여는 관리자 창인 PalDefender Client도 제공합니다.
 
 !!! warning "버전 2는 베타입니다"
-    아직 버그가 있을 수 있습니다. 먼저 서버 사본에서 사용해 보고, 작동하지 않는 부분을 알려 주세요. 안정 버전은 1.10.2이며 [별도의 위키](https://ultimeit.github.io/PalDefender/)가 있습니다.
+    아직 버그가 있을 수 있습니다. 먼저 서버 사본에서 사용해 보고, 작동하지 않는 부분을 알려 주세요. 안정 버전은 1.10.2이며 [별도의 위키](https://zvendson.github.io/PalDefender/)가 있습니다.
 
 [서버 설치](server/installation.md){ .md-button .md-button--primary } [클라이언트 설치](client/installation.md){ .md-button } [자주 묻는 질문](faq.md){ .md-button }
 
-[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
+[Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Zvendson/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
 [![코드 PALDEFENDER로 Palworld 서버 30% 할인](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
 
@@ -53,4 +53,4 @@ PalDefender는 Palworld 전용 서버를 치트, 버그 악용, 크래시로부�
 
 Palworld는 [Pocketpair, Inc.](https://www.pocketpair.jp/palworld)가 만들었습니다. 멋진 게임을 만들어 주셔서 감사합니다. PalDefender는 팬이 만들었으며 Pocketpair와는 관계가 없습니다.
 
-이 위키에서 오류를 찾으셨나요? [Discord](https://discord.gg/bdTxPbwSEW)나 [GitHub](https://github.com/Ultimeit/PalDefender/issues)에서 알려 주세요.
+이 위키에서 오류를 찾으셨나요? [Discord](https://discord.gg/bdTxPbwSEW)나 [GitHub](https://github.com/Zvendson/PalDefender/issues)에서 알려 주세요.

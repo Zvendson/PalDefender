@@ -49,4 +49,4 @@ PalDefender bisa menulis ke kanal di Discord-mu.
 
 PalDefender menulis sebuah folder ke `PalDefender/Crashes` dengan `Report.txt`: apa yang crash, versinya, mod yang dimuat, dan baris-baris terakhir log. Id pemain, alamat IP, dan kata sandi tidak disertakan.
 
-Untuk mendapat bantuan, kirim `Report.txt` di [Discord](https://discord.gg/bdTxPbwSEW) atau [GitHub](https://github.com/Ultimeit/PalDefender/issues). `Dump.dmp` adalah sebagian isi memori server. Kirim hanya kepada orang yang kamu percaya.
+Untuk mendapat bantuan, kirim `Report.txt` di [Discord](https://discord.gg/bdTxPbwSEW) atau [GitHub](https://github.com/Zvendson/PalDefender/issues). `Dump.dmp` adalah sebagian isi memori server. Kirim hanya kepada orang yang kamu percaya.

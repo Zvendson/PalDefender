@@ -110,7 +110,7 @@ Please use Windows Terminal (or any alternative with proper unicode support) ins
 <details><summary style="font-size:16px">How can I report crashes?</summary>
 
 <p>
-Send following files in the <a href="https://github.com/Ultimeit/PalDefender/issues" target="_blank">issue section</a>:
+Send following files in the <a href="https://github.com/Zvendson/PalDefender/issues" target="_blank">issue section</a>:
 <ul>
   <li><span class="path-partial">.../Pal/Saved/Crashes/&lt;random numbers&gt;/</span><span class="file-partial">CrashContext.runtime-xml</span>
   <li><span class="path-partial">.../Pal/Binaries/Win64/PalDefender/Logs/</span><span class="file-partial">&lt;recent logs&gt;</span>

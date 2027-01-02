@@ -153,4 +153,4 @@
     在我们的 [Discord](https://discord.gg/bdTxPbwSEW) 上。请告诉我们 PalDefender 和游戏的版本、你做了什么、发生了什么，并附上 `PalDefender/Logs` 中最新的文件。
 
 ??? question "在哪里报告错误或新的作弊手段？"
-    在 [GitHub](https://github.com/Ultimeit/PalDefender/issues) 上。如果可能被他人滥用，请改为在 Discord 上私信版主。
+    在 [GitHub](https://github.com/Zvendson/PalDefender/issues) 上。如果可能被他人滥用，请改为在 Discord 上私信版主。

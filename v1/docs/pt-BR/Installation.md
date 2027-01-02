@@ -8,7 +8,7 @@ A instalação de um servidor Palworld em si não é abordada aqui. Se ainda est
 
 ## Windows
 
-1. Baixe <span class="file">PalDefender_Windows.zip</span> de <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub versões</a>.
+1. Baixe <span class="file">PalDefender_Windows.zip</span> de <a href="https://github.com/Zvendson/PalDefender/releases/latest/" target="_blank">GitHub versões</a>.
 2. Extraia o conteúdo de <span class="file">PalDefender_Windows.zip</span> (<span class="file">PalDefender.dll</span> e <span class="file">d3d9.dll</span>) e coloque-o em seu subdiretório PalServer:
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. Sua estrutura deve ficar assim:
@@ -62,7 +62,7 @@ Palworld_Server/
     - O servidor dedicado Linux **x86-64**. A versão ARM64 do servidor não é suportada.
     - `libcurl4` para o heartbeat e os webhooks do Discord, por exemplo `sudo apt install libcurl4` no Debian e Ubuntu. Sem ele, o servidor e o PalDefender continuam funcionando; apenas esses dois recursos ficam desativados.
 
-1. Baixe <span class="file">PalDefender_Linux.zip</span> de <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub versões</a>.
+1. Baixe <span class="file">PalDefender_Linux.zip</span> de <a href="https://github.com/Zvendson/PalDefender/releases/latest/" target="_blank">GitHub versões</a>.
 2. Extraia <span class="file">PalDefender.so</span> de <span class="file">PalDefender_Linux.zip</span> e coloque-o em seu subdiretório PalServer:
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. Sua estrutura deve ficar assim:

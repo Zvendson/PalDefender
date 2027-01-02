@@ -39,4 +39,4 @@ Alamat-alamat lama sudah tidak ada. Masing-masing punya yang baru, lihat [pindah
 
 ## Kembali ke versi lama {#going-back}
 
-Hentikan server, pasang lagi berkas lama dan salinan folder `PalDefender`, lalu jalankan server. [Wiki versi 1](https://ultimeit.github.io/PalDefender/) tetap tersedia online.
+Hentikan server, pasang lagi berkas lama dan salinan folder `PalDefender`, lalu jalankan server. [Wiki versi 1](https://zvendson.github.io/PalDefender/) tetap tersedia online.

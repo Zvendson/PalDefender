@@ -153,4 +153,4 @@
     私たちの [Discord](https://discord.gg/bdTxPbwSEW) へどうぞ。PalDefender とゲームのバージョン、何をして何が起きたかを書き、`PalDefender/Logs` にある最新のファイルを添えてください。
 
 ??? question "不具合や新しいチートは、どこに報告すればよいですか？"
-    [GitHub](https://github.com/Ultimeit/PalDefender/issues) に報告してください。ほかの人に悪用されるおそれがある場合は、Discord のモデレーターに非公開で連絡してください。
+    [GitHub](https://github.com/Zvendson/PalDefender/issues) に報告してください。ほかの人に悪用されるおそれがある場合は、Discord のモデレーターに非公開で連絡してください。

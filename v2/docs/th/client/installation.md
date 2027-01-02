@@ -2,7 +2,7 @@
 
 PalDefender Client มีสองไฟล์สำหรับเกมของคุณเอง ส่วนเซิร์ฟเวอร์ต้องมี PalDefender 2.0
 
-1. ดาวน์โหลด `PalDefenderClient.zip` จาก [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases)
+1. ดาวน์โหลด `PalDefenderClient.zip` จาก [GitHub Releases](https://github.com/Zvendson/PalDefender/releases)
 2. ปิดเกม
 3. วาง `d3d9.dll` และ `PalDefenderClient.dll` ลงในโฟลเดอร์ของเกม:
 

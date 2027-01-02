@@ -39,4 +39,4 @@ PalDefender 2.0 は、バージョン 1.10 の設定、BAN、ホワイトリス�
 
 ## 元のバージョンに戻す {#going-back}
 
-サーバーを停止し、古いファイルと、コピーしておいた `PalDefender` フォルダーを戻して、起動します。[バージョン 1 の Wiki](https://ultimeit.github.io/PalDefender/) は、これからも公開されています。
+サーバーを停止し、古いファイルと、コピーしておいた `PalDefender` フォルダーを戻して、起動します。[バージョン 1 の Wiki](https://zvendson.github.io/PalDefender/) は、これからも公開されています。

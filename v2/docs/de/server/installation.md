@@ -3,9 +3,9 @@
 Du brauchst einen dedizierten Palworld-Server unter Windows oder 64-Bit-Linux. Suchst du noch einen, dann sieh dir unseren [Partner](../partnerships.md) an.
 
 !!! warning "Version 2 ist in der Beta"
-    Sie kann noch Fehler haben. Probiere sie zuerst mit einer Kopie deines Servers aus und sag uns, was nicht funktioniert. Die stabile Version ist 1.10.2, und sie hat [ihr eigenes Wiki](https://ultimeit.github.io/PalDefender/).
+    Sie kann noch Fehler haben. Probiere sie zuerst mit einer Kopie deines Servers aus und sag uns, was nicht funktioniert. Die stabile Version ist 1.10.2, und sie hat [ihr eigenes Wiki](https://zvendson.github.io/PalDefender/).
 
-Lade die neueste Beta von Version 2 von [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases) herunter.
+Lade die neueste Beta von Version 2 von [GitHub Releases](https://github.com/Zvendson/PalDefender/releases) herunter.
 
 ## Windows {#windows}
 

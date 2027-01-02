@@ -110,7 +110,7 @@ Use o terminal Windows (ou qualquer alternativa com suporte unicode adequado) em
 <details><summary style="font-size:16px">Como posso relatar falhas?</summary>
 
 <p>
-Envie os seguintes arquivos na <a href="https://github.com/Ultimeit/PalDefender/issues" target="_blank">seção de problemas</a>:
+Envie os seguintes arquivos na <a href="https://github.com/Zvendson/PalDefender/issues" target="_blank">seção de problemas</a>:
 <ul>
   <li><span class="path-partial">.../Pal/Saved/Crashes/&lt;random numbers&gt;/</span><span class="file-partial">CrashContext.runtime-xml</span>
   <li><span class="path-partial">.../Pal/Binaries/Win64/PalDefender/Logs/</span><span class="file-partial">&lt;recent logs&gt;</span>

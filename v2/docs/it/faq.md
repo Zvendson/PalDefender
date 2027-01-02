@@ -153,4 +153,4 @@
     Sul nostro [Discord](https://discord.gg/bdTxPbwSEW). Dicci le versioni di PalDefender e del gioco, cosa hai fatto e cosa è successo, e allega il file più recente da `PalDefender/Logs`.
 
 ??? question "Dove segnalo un errore o un nuovo trucco?"
-    Su [GitHub](https://github.com/Ultimeit/PalDefender/issues). Se altri potrebbero abusarne, scrivi invece in privato a un moderatore su Discord.
+    Su [GitHub](https://github.com/Zvendson/PalDefender/issues). Se altri potrebbero abusarne, scrivi invece in privato a un moderatore su Discord.

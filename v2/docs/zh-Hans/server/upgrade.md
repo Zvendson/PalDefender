@@ -39,4 +39,4 @@ PalDefender 2.0 会沿用你在 1.10 版本中的设置、封禁、白名单、�
 
 ## 退回旧版本 {#going-back}
 
-停止服务器，放回旧文件和你备份的 `PalDefender` 文件夹，然后启动服务器。[版本 1 的 Wiki](https://ultimeit.github.io/PalDefender/) 仍可在线阅读。
+停止服务器，放回旧文件和你备份的 `PalDefender` 文件夹，然后启动服务器。[版本 1 的 Wiki](https://zvendson.github.io/PalDefender/) 仍可在线阅读。

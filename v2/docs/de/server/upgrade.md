@@ -39,4 +39,4 @@ Die alten Adressen gibt es nicht mehr. Jede hat eine neue, siehe [Umstieg von Ve
 
 ## Zurück zur alten Version {#going-back}
 
-Halte den Server an, spiel die alten Dateien und deine Kopie des Ordners `PalDefender` wieder ein und starte ihn. Das [Wiki von Version 1](https://ultimeit.github.io/PalDefender/) bleibt online.
+Halte den Server an, spiel die alten Dateien und deine Kopie des Ordners `PalDefender` wieder ein und starte ihn. Das [Wiki von Version 1](https://zvendson.github.io/PalDefender/) bleibt online.

@@ -9,14 +9,17 @@
 
 PalDefender protects dedicated Palworld servers from cheats, exploits and crashes. It checks what players do before the server does it, on Windows and on Linux.
 
-| Version | State | Wiki |
-| --- | --- | --- |
-| **1.10.2** | Stable | https://ultimeit.github.io/PalDefender/ |
-| **2.0** | Beta | https://ultimeit.github.io/PalDefender/v2/ |
+## Wiki
 
-Version 2 adds roles, events, zones, stored bases and the optional **PalDefender Client**, an admin window inside the game in all 17 languages of Palworld. It can still have bugs: try it on a copy of your server first.
+**https://zvendson.github.io/PalDefender/**
 
-![The admin window of version 2](v2/docs/assets/client/dashboard.png)
+It covers **PalDefender 1.10.2**, the stable version: installation, commands, settings, file types and the REST API.
+
+### Version 2 (beta)
+
+Version 2 adds roles, events, zones, stored bases and an optional admin window inside the game. It can still have bugs, so try it on a copy of your server first. It has a wiki of its own, one click away in the bar above every page: https://zvendson.github.io/PalDefender/v2/
+
+## Credits
 
 PalDefender 1.X was originally created by [Ultimeit](https://github.com/Ultimeit). PalDefender 2.X is created by [Zvendson](https://github.com/Zvendson).
 

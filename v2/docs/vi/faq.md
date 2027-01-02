@@ -153,4 +153,4 @@
     Trên [Discord](https://discord.gg/bdTxPbwSEW) của chúng tôi. Hãy cho biết phiên bản của PalDefender và của game, bạn đã làm gì và điều gì đã xảy ra, rồi đính kèm tệp mới nhất từ `PalDefender/Logs`.
 
 ??? question "Tôi báo lỗi hoặc một kiểu gian lận mới ở đâu?"
-    Trên [GitHub](https://github.com/Ultimeit/PalDefender/issues). Nếu người khác có thể lợi dụng nó, hãy nhắn riêng cho một người điều hành trên Discord.
+    Trên [GitHub](https://github.com/Zvendson/PalDefender/issues). Nếu người khác có thể lợi dụng nó, hãy nhắn riêng cho một người điều hành trên Discord.

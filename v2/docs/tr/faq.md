@@ -153,4 +153,4 @@
     [Discord](https://discord.gg/bdTxPbwSEW) sunucumuzdan. PalDefender'ın ve oyunun sürümlerini, ne yaptığınızı ve ne olduğunu yazın; `PalDefender/Logs` içindeki en yeni dosyayı da ekleyin.
 
 ??? question "Bir hatayı veya yeni bir hileyi nereye bildiririm?"
-    [GitHub](https://github.com/Ultimeit/PalDefender/issues) üzerinden bildirin. Başkaları bunu kötüye kullanabilecekse bunun yerine Discord'da bir moderatöre özelden yazın.
+    [GitHub](https://github.com/Zvendson/PalDefender/issues) üzerinden bildirin. Başkaları bunu kötüye kullanabilecekse bunun yerine Discord'da bir moderatöre özelden yazın.

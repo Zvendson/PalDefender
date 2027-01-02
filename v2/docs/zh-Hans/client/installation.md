@@ -2,7 +2,7 @@
 
 客户端由两个文件组成，放在你自己的游戏中。服务器需要 PalDefender 2.0。
 
-1. 从 [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases) 下载 `PalDefenderClient.zip`。
+1. 从 [GitHub Releases](https://github.com/Zvendson/PalDefender/releases) 下载 `PalDefenderClient.zip`。
 2. 关闭游戏。
 3. 将 `d3d9.dll` 和 `PalDefenderClient.dll` 放入游戏文件夹：
 

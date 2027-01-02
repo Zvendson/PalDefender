@@ -2,7 +2,7 @@
 
 Client, kendi oyununuza koyacağınız iki dosyadan oluşur. Sunucuda PalDefender 2.0 gerekir.
 
-1. `PalDefenderClient.zip` dosyasını [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases) sayfasından indirin.
+1. `PalDefenderClient.zip` dosyasını [GitHub Releases](https://github.com/Zvendson/PalDefender/releases) sayfasından indirin.
 2. Oyunu kapatın.
 3. `d3d9.dll` ve `PalDefenderClient.dll` dosyalarını oyunun klasörüne koyun:
 

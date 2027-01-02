@@ -153,4 +153,4 @@
     В нашем [Discord](https://discord.gg/bdTxPbwSEW). Напишите версии PalDefender и игры, что вы делали и что произошло, и приложите самый новый файл из `PalDefender/Logs`.
 
 ??? question "Куда сообщить об ошибке или новом чите?"
-    На [GitHub](https://github.com/Ultimeit/PalDefender/issues). Если этим могут злоупотребить другие, лучше напишите модератору в Discord лично.
+    На [GitHub](https://github.com/Zvendson/PalDefender/issues). Если этим могут злоупотребить другие, лучше напишите модератору в Discord лично.

@@ -49,4 +49,4 @@ PalDefender 可以在你 Discord 的頻道中發送訊息。
 
 PalDefender 會在 `PalDefender/Crashes` 建立一個資料夾，裡面有 `Report.txt`：什麼地方當機、版本、已載入的模組，以及日誌的最後幾行。玩家的 id、IP 位址和密碼不會寫入。
 
-需要協助時，請把 `Report.txt` 傳到 [Discord](https://discord.gg/bdTxPbwSEW) 或 [GitHub](https://github.com/Ultimeit/PalDefender/issues)。`Dump.dmp` 是伺服器記憶體的一部分。只能傳給你信任的人。
+需要協助時，請把 `Report.txt` 傳到 [Discord](https://discord.gg/bdTxPbwSEW) 或 [GitHub](https://github.com/Zvendson/PalDefender/issues)。`Dump.dmp` 是伺服器記憶體的一部分。只能傳給你信任的人。

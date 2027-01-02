@@ -110,7 +110,7 @@ Veuillez utiliser le terminal Windows (ou toute alternative avec une prise en ch
 <details><summary style="font-size:16px">Comment puis-je signaler des plantages ?</summary>
 
 <p>
-Envoyez les fichiers suivants dans la section <a href="https://github.com/Ultimeit/PalDefender/issues" target="_blank">issue</a> :
+Envoyez les fichiers suivants dans la section <a href="https://github.com/Zvendson/PalDefender/issues" target="_blank">issue</a> :
 <ul>
   <li><span class="path-partial">.../Pal/Saved/Crashes/&lt;random numbers&gt;/</span><span class="file-partial">CrashContext.runtime-xml</span>
   <li><span class="path-partial">.../Pal/Binaries/Win64/PalDefender/Logs/</span><span class="file-partial">&lt;recent logs&gt;</span>

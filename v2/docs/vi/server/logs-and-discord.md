@@ -49,4 +49,4 @@ Các [webhook khác](settings.md#webhooks) không cần gì thêm. Không có g�
 
 PalDefender ghi một thư mục vào `PalDefender/Crashes`, trong đó có `Report.txt`: phần nào bị sập, các phiên bản, các mod đã nạp và những dòng cuối của nhật ký. Id người chơi, địa chỉ IP và mật khẩu được lược bỏ.
 
-Để được giúp đỡ, hãy gửi `Report.txt` trên [Discord](https://discord.gg/bdTxPbwSEW) hoặc [GitHub](https://github.com/Ultimeit/PalDefender/issues). `Dump.dmp` là một phần bộ nhớ của máy chủ. Chỉ gửi nó cho người bạn tin tưởng.
+Để được giúp đỡ, hãy gửi `Report.txt` trên [Discord](https://discord.gg/bdTxPbwSEW) hoặc [GitHub](https://github.com/Zvendson/PalDefender/issues). `Dump.dmp` là một phần bộ nhớ của máy chủ. Chỉ gửi nó cho người bạn tin tưởng.

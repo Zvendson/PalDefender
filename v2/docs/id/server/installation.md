@@ -3,9 +3,9 @@
 Kamu membutuhkan server dedicated Palworld di Windows atau Linux 64-bit. Jika masih mencari, lihat [mitra](../partnerships.md) kami.
 
 !!! warning "Versi 2 masih beta"
-    Versi ini masih bisa punya bug. Coba dulu di salinan servermu, dan beri tahu kami apa yang tidak berfungsi. Versi stabilnya adalah 1.10.2, dan punya [wiki sendiri](https://ultimeit.github.io/PalDefender/).
+    Versi ini masih bisa punya bug. Coba dulu di salinan servermu, dan beri tahu kami apa yang tidak berfungsi. Versi stabilnya adalah 1.10.2, dan punya [wiki sendiri](https://zvendson.github.io/PalDefender/).
 
-Unduh beta terbaru versi 2 dari [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases).
+Unduh beta terbaru versi 2 dari [GitHub Releases](https://github.com/Zvendson/PalDefender/releases).
 
 ## Windows {#windows}
 

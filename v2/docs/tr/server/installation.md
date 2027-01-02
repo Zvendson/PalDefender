@@ -3,9 +3,9 @@
 Windows veya 64 bit Linux üzerinde özel bir Palworld sunucusu gerekir. Henüz sunucunuz yoksa [iş ortağımıza](../partnerships.md) bakın.
 
 !!! warning "Sürüm 2 beta aşamasında"
-    Hâlâ hatalar içerebilir. Önce sunucunuzun bir kopyasında deneyin ve neyin çalışmadığını bize bildirin. Kararlı sürüm 1.10.2'dir ve [kendi wikisi](https://ultimeit.github.io/PalDefender/) vardır.
+    Hâlâ hatalar içerebilir. Önce sunucunuzun bir kopyasında deneyin ve neyin çalışmadığını bize bildirin. Kararlı sürüm 1.10.2'dir ve [kendi wikisi](https://zvendson.github.io/PalDefender/) vardır.
 
-Sürüm 2'nin en yeni betasını [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases) sayfasından indirin.
+Sürüm 2'nin en yeni betasını [GitHub Releases](https://github.com/Zvendson/PalDefender/releases) sayfasından indirin.
 
 ## Windows {#windows}
 

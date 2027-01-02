@@ -3,9 +3,9 @@
 Windows 또는 64비트 Linux에서 실행되는 Palworld 전용 서버가 필요합니다. 아직 서버를 찾고 있다면 저희 [파트너](../partnerships.md)를 확인해 보세요.
 
 !!! warning "버전 2는 베타입니다"
-    아직 버그가 있을 수 있습니다. 먼저 서버 사본에서 사용해 보고, 작동하지 않는 부분을 알려 주세요. 안정 버전은 1.10.2이며 [별도의 위키](https://ultimeit.github.io/PalDefender/)가 있습니다.
+    아직 버그가 있을 수 있습니다. 먼저 서버 사본에서 사용해 보고, 작동하지 않는 부분을 알려 주세요. 안정 버전은 1.10.2이며 [별도의 위키](https://zvendson.github.io/PalDefender/)가 있습니다.
 
-[GitHub Releases](https://github.com/Ultimeit/PalDefender/releases)에서 버전 2의 최신 베타를 다운로드하세요.
+[GitHub Releases](https://github.com/Zvendson/PalDefender/releases)에서 버전 2의 최신 베타를 다운로드하세요.
 
 ## Windows {#windows}
 

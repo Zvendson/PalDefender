@@ -3,9 +3,9 @@
 คุณต้องมีเซิร์ฟเวอร์เฉพาะของ Palworld บน Windows หรือ Linux แบบ 64 บิต ถ้ายังหาเซิร์ฟเวอร์อยู่ ดู [พาร์ตเนอร์](../partnerships.md) ของเรา
 
 !!! warning "เวอร์ชัน 2 ยังเป็นเบต้า"
-    อาจยังมีบั๊กอยู่ ลองใช้กับสำเนาของเซิร์ฟเวอร์ก่อน แล้วบอกเราว่าอะไรไม่ทำงาน เวอร์ชันเสถียรคือ 1.10.2 ซึ่งมี[วิกิของตัวเอง](https://ultimeit.github.io/PalDefender/)
+    อาจยังมีบั๊กอยู่ ลองใช้กับสำเนาของเซิร์ฟเวอร์ก่อน แล้วบอกเราว่าอะไรไม่ทำงาน เวอร์ชันเสถียรคือ 1.10.2 ซึ่งมี[วิกิของตัวเอง](https://zvendson.github.io/PalDefender/)
 
-ดาวน์โหลดเบต้าล่าสุดของเวอร์ชัน 2 จาก [GitHub Releases](https://github.com/Ultimeit/PalDefender/releases)
+ดาวน์โหลดเบต้าล่าสุดของเวอร์ชัน 2 จาก [GitHub Releases](https://github.com/Zvendson/PalDefender/releases)
 
 ## Windows {#windows}
 

@@ -110,7 +110,7 @@ RCON 没有游戏内玩家角色，因此 PalDefender 无法推断你的位置�
 <details><summary style="font-size:16px">如何报告崩溃？</summary>
 
 <p>
-请在 <a href="https://github.com/Ultimeit/PalDefender/issues" target="_blank">Issue 区</a>发送以下文件：
+请在 <a href="https://github.com/Zvendson/PalDefender/issues" target="_blank">Issue 区</a>发送以下文件：
 <ul>
   <li><span class="path-partial">.../Pal/Saved/Crashes/&lt;random numbers&gt;/</span><span class="file-partial">CrashContext.runtime-xml</span>
   <li><span class="path-partial">.../Pal/Binaries/Win64/PalDefender/Logs/</span><span class="file-partial">&lt;recent logs&gt;</span>

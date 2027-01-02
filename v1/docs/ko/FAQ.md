@@ -110,7 +110,7 @@ RCON에는 게임 내 플레이어 캐릭터가 없으므로 PalDefender가 실�
 <details><summary style="font-size:16px">충돌은 어떻게 제보하나요?</summary>
 
 <p>
-다음 파일을 <a href="https://github.com/Ultimeit/PalDefender/issues" target="_blank">이슈 게시판</a>에 첨부하세요.
+다음 파일을 <a href="https://github.com/Zvendson/PalDefender/issues" target="_blank">이슈 게시판</a>에 첨부하세요.
 <ul>
   <li><span class="path-partial">.../Pal/Saved/Crashes/&lt;임의의 숫자&gt;/</span><span class="file-partial">CrashContext.runtime-xml</span>
   <li><span class="path-partial">.../Pal/Binaries/Win64/PalDefender/Logs/</span><span class="file-partial">&lt;최근 로그&gt;</span>
