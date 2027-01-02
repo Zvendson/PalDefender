@@ -1,0 +1,3134 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="PalDefender: protection and an admin window for dedicated Palworld servers">
+      
+      
+        <meta name="author" content="Zvend">
+      
+      
+        <link rel="canonical" href="https://zvendson.github.io/PalDefender/v2/zh-Hans/server/settings/">
+      
+      
+        <link rel="prev" href="../first-steps/">
+      
+      
+        <link rel="next" href="../commands/">
+      
+      
+        
+          <link rel="alternate" href="../../../server/settings/" hreflang="en">
+        
+          <link rel="alternate" href="../../../de/server/settings/" hreflang="de">
+        
+          <link rel="alternate" href="../../../es/server/settings/" hreflang="es">
+        
+          <link rel="alternate" href="../../../es-MX/server/settings/" hreflang="es-MX">
+        
+          <link rel="alternate" href="../../../fr/server/settings/" hreflang="fr">
+        
+          <link rel="alternate" href="../../../id/server/settings/" hreflang="id">
+        
+          <link rel="alternate" href="../../../it/server/settings/" hreflang="it">
+        
+          <link rel="alternate" href="../../../ja/server/settings/" hreflang="ja">
+        
+          <link rel="alternate" href="../../../ko/server/settings/" hreflang="ko">
+        
+          <link rel="alternate" href="../../../pl/server/settings/" hreflang="pl">
+        
+          <link rel="alternate" href="../../../pt-BR/server/settings/" hreflang="pt-BR">
+        
+          <link rel="alternate" href="../../../ru/server/settings/" hreflang="ru">
+        
+          <link rel="alternate" href="../../../th/server/settings/" hreflang="th">
+        
+          <link rel="alternate" href="../../../tr/server/settings/" hreflang="tr">
+        
+          <link rel="alternate" href="../../../vi/server/settings/" hreflang="vi">
+        
+          <link rel="alternate" href="./" hreflang="zh-Hans">
+        
+          <link rel="alternate" href="../../../zh-Hant/server/settings/" hreflang="zh-Hant">
+        
+      
+      
+      <link rel="icon" href="../../../assets/LogoWiki.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>设置 - PalDefender 2 Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+  
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  <style>:root{--md-admonition-icon--note:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22m8.533.133%205.25%201.68A1.75%201.75%200%200%201%2015%203.48V7c0%201.566-.32%203.182-1.303%204.682-.983%201.498-2.585%202.813-5.032%203.855a1.7%201.7%200%200%201-1.33%200c-2.447-1.042-4.049-2.357-5.032-3.855C1.32%2010.182%201%208.566%201%207V3.48a1.75%201.75%200%200%201%201.217-1.667l5.25-1.68a1.75%201.75%200%200%201%201.066%200m-.61%201.429zl-5.25%201.68a.25.25%200%200%200-.174.237V7c0%201.36.275%202.666%201.057%203.859.784%201.194%202.121%202.342%204.366%203.298a.2.2%200%200%200%20.154%200c2.245-.957%203.582-2.103%204.366-3.297C13.225%209.666%2013.5%208.358%2013.5%207V3.48a.25.25%200%200%200-.174-.238l-5.25-1.68a.25.25%200%200%200-.153%200M11.28%206.28l-3.5%203.5a.75.75%200%200%201-1.06%200l-1.5-1.5a.749.749%200%200%201%20.326-1.275.75.75%200%200%201%20.734.215l.97.97%202.97-2.97a.75.75%200%200%201%201.042.018.75.75%200%200%201%20.018%201.042%22/%3E%3C/svg%3E');--md-admonition-icon--tip:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M9.504.43a1.516%201.516%200%200%201%202.437%201.713L10.415%205.5h2.123c1.57%200%202.346%201.909%201.22%203.004l-7.34%207.142a1.25%201.25%200%200%201-.871.354h-.302a1.25%201.25%200%200%201-1.157-1.723L5.633%2010.5H3.462c-1.57%200-2.346-1.909-1.22-3.004zm1.047%201.074L3.286%208.571A.25.25%200%200%200%203.462%209H6.75a.75.75%200%200%201%20.694%201.034l-1.713%204.188%206.982-6.793A.25.25%200%200%200%2012.538%207H9.25a.75.75%200%200%201-.683-1.06l2.008-4.418.003-.006-.004-.009-.006-.006-.008-.001q-.005%200-.009.004%22/%3E%3C/svg%3E');--md-admonition-icon--warning:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M6.457%201.047c.659-1.234%202.427-1.234%203.086%200l6.082%2011.378A1.75%201.75%200%200%201%2014.082%2015H1.918a1.75%201.75%200%200%201-1.543-2.575Zm1.763.707a.25.25%200%200%200-.44%200L1.698%2013.132a.25.25%200%200%200%20.22.368h12.164a.25.25%200%200%200%20.22-.368Zm.53%203.996v2.5a.75.75%200%200%201-1.5%200v-2.5a.75.75%200%200%201%201.5%200M9%2011a1%201%200%201%201-2%200%201%201%200%200%201%202%200%22/%3E%3C/svg%3E');--md-admonition-icon--danger:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M9.533.753V.752c.217%202.385%201.463%203.626%202.653%204.81C13.37%206.74%2014.498%207.863%2014.498%2010c0%203.5-3%206-6.5%206S1.5%2013.512%201.5%2010c0-1.298.536-2.56%201.425-3.286.376-.308.862%200%201.035.454C4.46%208.487%205.581%208.419%206%208c.282-.282.341-.811-.003-1.5C4.34%203.187%207.035.75%208.77.146c.39-.137.726.194.763.607M7.998%2014.5c2.832%200%205-1.98%205-4.5%200-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621%201.58-.046%202.73.473.947.67%202.284-.278%203.232-.61.61-1.545.84-2.403.633a2.8%202.8%200%200%201-1.436-.874A3.2%203.2%200%200%200%203%2010c0%202.53%202.164%204.5%204.998%204.5%22/%3E%3C/svg%3E');}</style>
+
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+<div class="pd-versions">
+  <span>PalDefender 1.10.2 是稳定版，PalDefender 2 处于测试阶段。</span>
+  <nav>
+    <a href="../../../../zh/">1.10.2 · 稳定版</a>
+    <a href="../../../../v2/zh-Hans/" class="pd-here">2.0 · 测试版</a>
+  </nav>
+</div>
+
+          </div>
+          
+        </aside>
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../" title="PalDefender 2 Wiki" class="md-header__button md-logo" aria-label="PalDefender 2 Wiki" data-md-component="logo">
+      
+  <img src="../../../assets/LogoWiki.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PalDefender 2 Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              设置
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="选择当前语言">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../../server/settings/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../de/server/settings/" hreflang="de" class="md-select__link">
+              Deutsch
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../es/server/settings/" hreflang="es" class="md-select__link">
+              Español (España)
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../es-MX/server/settings/" hreflang="es-MX" class="md-select__link">
+              Español (Latinoamérica)
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../fr/server/settings/" hreflang="fr" class="md-select__link">
+              Français
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../id/server/settings/" hreflang="id" class="md-select__link">
+              Bahasa Indonesia
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../it/server/settings/" hreflang="it" class="md-select__link">
+              Italiano
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ja/server/settings/" hreflang="ja" class="md-select__link">
+              日本語
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ko/server/settings/" hreflang="ko" class="md-select__link">
+              한국어
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../pl/server/settings/" hreflang="pl" class="md-select__link">
+              Polski
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../pt-BR/server/settings/" hreflang="pt-BR" class="md-select__link">
+              Português (Brasil)
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/server/settings/" hreflang="ru" class="md-select__link">
+              Русский
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../th/server/settings/" hreflang="th" class="md-select__link">
+              ไทย
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../tr/server/settings/" hreflang="tr" class="md-select__link">
+              Türkçe
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../vi/server/settings/" hreflang="vi" class="md-select__link">
+              Tiếng Việt
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="zh-Hans" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh-Hant/server/settings/" hreflang="zh-Hant" class="md-select__link">
+              繁體中文
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="分享" aria-label="分享" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Zvendson/PalDefender" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Zvendson/PalDefender
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  PalDefender
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  服务器
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../client/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  客户端
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../api/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  REST API
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../faq/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  常见问题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../partnerships/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  合作伙伴
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="PalDefender 2 Wiki" class="md-nav__button md-logo" aria-label="PalDefender 2 Wiki" data-md-component="logo">
+      
+  <img src="../../../assets/LogoWiki.png" alt="logo">
+
+    </a>
+    PalDefender 2 Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Zvendson/PalDefender" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Zvendson/PalDefender
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PalDefender
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    服务器
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    服务器
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    安装 PalDefender
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../first-steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    入门
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    设置
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    设置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#punishments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        处罚与警告
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        作弊检查
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#stamina" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        耐力、伤害与弹药
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#picking-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        远距离拾取
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#joining" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        谁可以加入
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#texts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        聊天与文本
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#announcements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        聊天公告
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        游戏规则
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        玩家历史记录
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#logs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        日志文件
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#webhooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Discord Webhook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        管理指令
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        服务器与 RCON
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#motd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        每日消息
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#languages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        语言
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    命令
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    身份组和权限
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../moderation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    玩家和处罚管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zones-and-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    区域和玩家规则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    活动
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    据点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pal-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    帕鲁模板
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../summons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    召唤
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../import-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导入规则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logs-and-discord/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    日志、历史记录和 Discord
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rcon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RCON
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    所有文件
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../upgrade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    从版本 1 升级到 2.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../client/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    客户端
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    客户端
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    安装客户端
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/sign-in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    登录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/players/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    玩家
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    地图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/guilds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    公会、据点和道具
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/creative/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    创造和预设
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/moderation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    窗口中的处罚管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/admins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    管理员和服务器设置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    窗口的设置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../client/security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    它有多安全？
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../api/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    REST API
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/reading/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    读取
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/actions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    操作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    示例
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/moving/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    从版本 1 迁移
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常见问题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partnerships/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    合作伙伴
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#punishments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        处罚与警告
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        作弊检查
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#stamina" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        耐力、伤害与弹药
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#picking-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        远距离拾取
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#joining" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        谁可以加入
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#texts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        聊天与文本
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#announcements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        聊天公告
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        游戏规则
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        玩家历史记录
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#logs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        日志文件
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#webhooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Discord Webhook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        管理指令
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        服务器与 RCON
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#motd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        每日消息
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#languages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        语言
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="导航栏" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../../" class="md-path__link">
+        
+  <span class="md-ellipsis">
+    PalDefender
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    服务器
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">设置</h1>
+<p>所有设置都在 <code>PalDefender/Config.json</code> 中。PalDefender 会在首次启动时创建该文件，并在更新后以默认值加入新设置。它绝不会更改你设置过的值。</p>
+<ul>
+<li><strong>在游戏中</strong>：使用窗口中的 <em>服务器设置</em>。更改会立即生效。</li>
+<li><strong>在文件中</strong>：保存文件，然后在聊天中或通过 RCON 发送 <code>/reloadcfg</code>。服务器可以继续运行。</li>
+</ul>
+<p><img alt="窗口中的设置" src="../../../assets/client/server-settings.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">表格中的图标</p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span> 最初只有所有者可以更改。<span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4c2.1 0 4.1.8 5.6 2.3 3.1 3.1 3.1 8.2 0 11.3-1.8 1.9-4.3 2.6-6.7 2.3l.5-2c1.7.2 3.5-.4 4.8-1.7 2.3-2.3 2.3-6.1 0-8.5C15.1 6.6 13.5 6 12 6v4.6l-5-5 5-5zM6.3 17.6C3.7 15 3.3 11 5.1 7.9l1.5 1.5c-1.1 2.2-.7 5 1.2 6.8q.75.75 1.8 1.2l-.6 2q-1.5-.6-2.7-1.8"/></svg></span> 需要重启服务器。</p>
+</div>
+<p>如果 PalDefender 无法读取文件，例如因为少了一个逗号，它会在日志中说明，保留之前的设置，并且不会改动文件。请改正后输入 <code>/reloadcfg</code>。JSON 不允许注释，最后一项后面也不能有逗号。</p>
+<h2 id="punishments">处罚与警告</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shouldWarnCheaters</code></td>
+<td><code>true</code></td>
+<td>在聊天中告知玩家其作弊已被发现。</td>
+</tr>
+<tr>
+<td><code>shouldWarnCheatersReason</code></td>
+<td><code>false</code></td>
+<td>同时告诉对方是因何被抓的。</td>
+</tr>
+<tr>
+<td><code>shouldKickCheaters</code></td>
+<td><code>true</code></td>
+<td>踢出作弊被抓的玩家。</td>
+</tr>
+<tr>
+<td><code>shouldBanCheaters</code></td>
+<td><code>false</code></td>
+<td>封禁作弊被抓的玩家。</td>
+</tr>
+<tr>
+<td><code>shouldIPBanCheaters</code></td>
+<td><code>false</code></td>
+<td>封禁作弊被抓玩家的 IP 地址。使用同一地址的其他人也会被一并封禁。</td>
+</tr>
+<tr>
+<td><code>allowPlayerReports</code></td>
+<td><code>true</code></td>
+<td>允许玩家在聊天中用 /report 向管理员举报他人。</td>
+</tr>
+<tr>
+<td><code>warningsUntilKick</code></td>
+<td><code>0</code></td>
+<td>管理员警告达到此次数后，每次新增警告还会踢出该玩家。0 表示从不。</td>
+</tr>
+<tr>
+<td><code>warningsUntilBan</code></td>
+<td><code>0</code></td>
+<td>管理员警告达到此次数后，每次新增警告还会封禁该玩家。0 表示从不。</td>
+</tr>
+<tr>
+<td><code>warningBanMinutes</code></td>
+<td><code>0</code></td>
+<td>警告过多导致的封禁时长（分钟）。0 表示永久。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="checks">作弊检查</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>itemSpawnDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测凭空制造道具的玩家。</td>
+</tr>
+<tr>
+<td><code>itemDupeDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止移动或购买负数数量的道具，这样做会复制道具。</td>
+</tr>
+<tr>
+<td><code>inventoryProtectionEnabled</code></td>
+<td><code>true</code></td>
+<td>阻止玩家拿走或销毁其他玩家的道具。</td>
+</tr>
+<tr>
+<td><code>containerAccessDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测伸手进入不属于自己的容器的玩家。</td>
+</tr>
+<tr>
+<td><code>fleaMarketDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测跳蚤市场中的作弊行为。</td>
+</tr>
+<tr>
+<td><code>fishingDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止不钓鱼就获得鱼，以及消耗他人的鱼饵。</td>
+</tr>
+<tr>
+<td><code>palAccessDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止拿取、移动、放生或出售其他玩家的帕鲁。</td>
+</tr>
+<tr>
+<td><code>impersonationDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止以其他玩家的名义发送请求，以及非公会会长任命公会会长。</td>
+</tr>
+<tr>
+<td><code>malformedRequestDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止发送含有可能导致服务器崩溃的数值的请求。</td>
+</tr>
+<tr>
+<td><code>rewardDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止领取没有任何 NPC 会给的表情奖励，以及不付费就订购鱼。</td>
+</tr>
+<tr>
+<td><code>attackSkillDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止给帕鲁装备未学会的攻击技能，或超出数量上限的技能。</td>
+</tr>
+<tr>
+<td><code>baseCampDupeDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止在据点最边缘建造，这样做会复制道具。</td>
+</tr>
+<tr>
+<td><code>flyDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测没有可供骑乘飞行的帕鲁却在飞行的玩家。</td>
+</tr>
+<tr>
+<td><code>interactionDistanceDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测拾取或使用距离过远物品的玩家。</td>
+</tr>
+<tr>
+<td><code>lockedRecipeDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止制作玩家尚未解锁的物品。</td>
+</tr>
+<tr>
+<td><code>workbenchRecipeDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止制作工作台上没有的配方。</td>
+</tr>
+<tr>
+<td><code>techPointDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止在点数不足时解锁科技。</td>
+</tr>
+<tr>
+<td><code>palSphereDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测投掷自己没有的帕鲁球的玩家。</td>
+</tr>
+<tr>
+<td><code>illegalSphereDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测使用游戏中无法获得的帕鲁球的玩家。</td>
+</tr>
+<tr>
+<td><code>palStatsDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测以游戏不允许的方式提升帕鲁属性的玩家。</td>
+</tr>
+<tr>
+<td><code>punishIllegalPalStats</code></td>
+<td><code>true</code></td>
+<td>同时处罚。关闭则只记录到日志。</td>
+</tr>
+<tr>
+<td><code>surgeryDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>禁止不与医生对话就给帕鲁做手术。</td>
+</tr>
+<tr>
+<td><code>punishSurgeryExploit</code></td>
+<td><code>true</code></td>
+<td>同时处罚不经医生尝试手术的玩家。关闭则只记录到日志。</td>
+</tr>
+<tr>
+<td><code>debugFunctionDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测使用游戏开发者功能的玩家。</td>
+</tr>
+<tr>
+<td><code>forgedDamageDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测玩家声称但未实际造成的伤害和击杀。</td>
+</tr>
+<tr>
+<td><code>pvpDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测服务器不允许对其他玩家及其帕鲁造成的伤害。</td>
+</tr>
+<tr>
+<td><code>liftDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>阻止玩家举起其他玩家及其帕鲁。</td>
+</tr>
+<tr>
+<td><code>dismantleDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>阻止玩家拆除他人的建筑。</td>
+</tr>
+<tr>
+<td><code>renameDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>阻止玩家给其他玩家改名。</td>
+</tr>
+<tr>
+<td><code>doubleLoginDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>拒绝已在服务器上的账号重复加入。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="stamina">耐力、伤害与弹药</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>staminaCheatDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测耐力从不下降的玩家。</td>
+</tr>
+<tr>
+<td><code>staminaCheatDetectionThresholdSeconds</code></td>
+<td><code>5</code></td>
+<td>该状态持续多少秒后才算作弊。</td>
+</tr>
+<tr>
+<td><code>damageCheatDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测造成超出能力范围伤害的玩家。</td>
+</tr>
+<tr>
+<td><code>damageCheatDetectionTolerancePercent</code></td>
+<td><code>25</code></td>
+<td>超出可能值后仍放行的百分比。</td>
+</tr>
+<tr>
+<td><code>damageCheatDetectionWeaponBasePowerMultiplier</code></td>
+<td><code>3</code></td>
+<td>单次攻击最多可达武器威力的多少倍。</td>
+</tr>
+<tr>
+<td><code>ammoCheatDetectionEnabled</code></td>
+<td><code>true</code></td>
+<td>检测装有不可能弹药的武器。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="picking-up">远距离拾取</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>antiVacuumEnabled</code></td>
+<td><code>true</code></td>
+<td>阻止玩家从远处拾取物品。</td>
+</tr>
+<tr>
+<td><code>antiVacuumMaxPickupDistance</code></td>
+<td><code>800</code></td>
+<td>物品在多远内可以拾取。100 为 1 米。</td>
+</tr>
+<tr>
+<td><code>antiVacuumBlockAutoPickup</code></td>
+<td><code>true</code></td>
+<td>检查地上的道具。</td>
+</tr>
+<tr>
+<td><code>antiVacuumBlockRelicObtain</code></td>
+<td><code>true</code></td>
+<td>检查世界中的翠叶鼠雕像。</td>
+</tr>
+<tr>
+<td><code>antiVacuumBlockNoteObtain</code></td>
+<td><code>true</code></td>
+<td>检查世界中的笔记。</td>
+</tr>
+<tr>
+<td><code>antiVacuumBlockEggPickup</code></td>
+<td><code>true</code></td>
+<td>禁止自动拾取帕鲁蛋。</td>
+</tr>
+<tr>
+<td><code>antiVacuumShowBlockMessage</code></td>
+<td><code>true</code></td>
+<td>告知玩家距离过远。</td>
+</tr>
+<tr>
+<td><code>antiVacuumBlockMessage</code></td>
+<td>一段文字</td>
+<td>距离过远时看到的内容。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="joining">谁可以加入</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>useWhitelist</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>false</code></td>
+<td>只允许白名单中的玩家加入。</td>
+</tr>
+<tr>
+<td><code>whitelistMessage</code></td>
+<td>一段文字</td>
+<td>不在白名单中的玩家看到的内容。</td>
+</tr>
+<tr>
+<td><code>bannedNames</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>anquan666</code>, <code>Goldberg</code></td>
+<td>拒绝名称中含有这些文本的玩家加入。区分大小写。</td>
+</tr>
+<tr>
+<td><code>uniquePlayerNames</code></td>
+<td><code>true</code></td>
+<td>防止两名玩家同名，不区分大小写。用已被占用的名字加入的人，名字后面会加上数字。</td>
+</tr>
+<tr>
+<td><code>reservedNames</code></td>
+<td><a href="../moderation/#names">一个列表</a></td>
+<td>任何玩家都不能使用的名字，不区分大小写；* 代表任意内容。用这些名字加入的人会被命名为 Player 加数字。即使没有此列表，也没有人能使用 PalDefender 自己的名字。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="texts">聊天与文本</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>language</code></td>
+<td><code>en</code></td>
+<td>PalDefender 在聊天中及对玩家使用的语言。日志文件保持英文。</td>
+</tr>
+<tr>
+<td><code>chatSenderName</code></td>
+<td><code>PalDefender</code></td>
+<td>PalDefender 在聊天中使用的名字。游戏把 SYSTEM 显示为蓝色，其他名字显示为白色；使用其他名字时，长消息会分成几条。</td>
+</tr>
+<tr>
+<td><code>MOTD</code></td>
+<td>三行</td>
+<td>玩家加入时在聊天中看到的内容，逐行显示。{PlayerName} 和 {ServerName} 会自动填入。</td>
+</tr>
+<tr>
+<td><code>bannedChatWords</code></td>
+<td><code>mmoexp</code>, <code>mm0exp</code></td>
+<td>拦截含有这些词语的聊天消息。游戏管理员可以发送。</td>
+</tr>
+<tr>
+<td><code>allowWhispers</code></td>
+<td><code>true</code></td>
+<td>允许玩家用 /w 互相私聊，用 /r 回复。管理员可以在历史记录中查看。</td>
+</tr>
+<tr>
+<td><code>hideChatFromOthers</code></td>
+<td><code>true</code></td>
+<td>公会聊天、附近玩家聊天和私聊只发送给可以阅读的玩家。关闭后，每个玩家的游戏都会收到全部内容，只是不显示。</td>
+</tr>
+<tr>
+<td><code>chatBypassWait</code></td>
+<td><code>true</code></td>
+<td>允许玩家随意快速发言。关闭则保留游戏自带的发言间隔。</td>
+</tr>
+<tr>
+<td><code>chatMessageMaxLen</code></td>
+<td><code>128</code></td>
+<td>聊天中每行的最大长度。PalDefender 会把自己过长的消息分成多行，且不接受更长的指令。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="announcements">聊天公告</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>announceConnections</code></td>
+<td><code>false</code></td>
+<td>在聊天中公告谁加入和离开。</td>
+</tr>
+<tr>
+<td><code>announceAdminConnections</code></td>
+<td><code>false</code></td>
+<td>管理员加入和离开时也会提示。</td>
+</tr>
+<tr>
+<td><code>announcePunishments</code></td>
+<td><code>false</code></td>
+<td>在聊天中公告谁因作弊被踢出或封禁。</td>
+</tr>
+<tr>
+<td><code>announcePlayerDeaths</code></td>
+<td><code>false</code></td>
+<td>在聊天中公告谁死了、怎么死的。</td>
+</tr>
+<tr>
+<td><code>announceOpenOilrigBoxes</code></td>
+<td><code>false</code></td>
+<td>在聊天中公告谁打开了钻井平台的最后一个宝箱。</td>
+</tr>
+<tr>
+<td><code>announceHelicopterKills</code></td>
+<td><code>false</code></td>
+<td>在聊天中公告谁击落了油田要塞的直升机。</td>
+</tr>
+<tr>
+<td><code>announcePlayerSummons</code></td>
+<td><code>false</code></td>
+<td>在聊天中公告玩家召唤了哪些袭击头目。</td>
+</tr>
+<tr>
+<td><code>announceAdminSummons</code></td>
+<td><code>false</code></td>
+<td>在聊天中公告管理员生成了哪些帕鲁、在何处。</td>
+</tr>
+<tr>
+<td><code>announceAdminSummonsKill</code></td>
+<td><code>true</code></td>
+<td>在聊天中公告谁击杀了管理员生成的帕鲁。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="rules">游戏规则</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>blockEmergencyRespawn</code></td>
+<td><code>true</code></td>
+<td>关闭游戏菜单中的紧急复活。</td>
+</tr>
+<tr>
+<td><code>palStatsMaxRank</code></td>
+<td><code>-1</code></td>
+<td>玩家可以将帕鲁属性提升到何种程度。0 表示完全不可，-1 表示游戏允许的上限。</td>
+</tr>
+<tr>
+<td><code>bannedBaseWorkers</code></td>
+<td><code>KingWhale</code>, <code>BOSS_KingWhale</code>, <code>BOSS_KingWhale_otomo</code></td>
+<td>不能在据点工作的帕鲁 ID。头目等变种需要单独添加。</td>
+</tr>
+<tr>
+<td><code>oilrigChestLockSeconds</code></td>
+<td><code>300</code></td>
+<td>击落大型钻井平台直升机的公会独占最后一个宝箱的秒数。0 表示不锁定。</td>
+</tr>
+<tr>
+<td><code>droppedPalPickupRange</code></td>
+<td><code>99999</code></td>
+<td>掉落的帕鲁在多远内可以拾取。100 为 1 米。</td>
+</tr>
+<tr>
+<td><code>treeHitPauseSeconds</code></td>
+<td><code>0.1</code></td>
+<td>两次砍树之间必须间隔的秒数。</td>
+</tr>
+<tr>
+<td><code>pvpMaxToBuildingDamage</code></td>
+<td><code>100</code></td>
+<td>对他人建筑单次攻击的最大伤害。0 表示无伤害。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="history">玩家历史记录</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>keepHistory</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4c2.1 0 4.1.8 5.6 2.3 3.1 3.1 3.1 8.2 0 11.3-1.8 1.9-4.3 2.6-6.7 2.3l.5-2c1.7.2 3.5-.4 4.8-1.7 2.3-2.3 2.3-6.1 0-8.5C15.1 6.6 13.5 6 12 6v4.6l-5-5 5-5zM6.3 17.6C3.7 15 3.3 11 5.1 7.9l1.5 1.5c-1.1 2.2-.7 5 1.2 6.8q.75.75 1.8 1.2l-.6 2q-1.5-.6-2.7-1.8"/></svg></span></td>
+<td><code>true</code></td>
+<td>记录玩家和管理员的操作。</td>
+</tr>
+<tr>
+<td><code>keepHistoryDays</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4c2.1 0 4.1.8 5.6 2.3 3.1 3.1 3.1 8.2 0 11.3-1.8 1.9-4.3 2.6-6.7 2.3l.5-2c1.7.2 3.5-.4 4.8-1.7 2.3-2.3 2.3-6.1 0-8.5C15.1 6.6 13.5 6 12 6v4.6l-5-5 5-5zM6.3 17.6C3.7 15 3.3 11 5.1 7.9l1.5 1.5c-1.1 2.2-.7 5 1.2 6.8q.75.75 1.8 1.2l-.6 2q-1.5-.6-2.7-1.8"/></svg></span></td>
+<td><code>90</code></td>
+<td>保存多少天，更早的会被删除。0 表示永久。</td>
+</tr>
+<tr>
+<td><code>recordPositions</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>true</code></td>
+<td>记录玩家所在的位置，用于地图上的轨迹和热力图。需要开启历史记录。</td>
+</tr>
+<tr>
+<td><code>keepPositionsDays</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4c2.1 0 4.1.8 5.6 2.3 3.1 3.1 3.1 8.2 0 11.3-1.8 1.9-4.3 2.6-6.7 2.3l.5-2c1.7.2 3.5-.4 4.8-1.7 2.3-2.3 2.3-6.1 0-8.5C15.1 6.6 13.5 6 12 6v4.6l-5-5 5-5zM6.3 17.6C3.7 15 3.3 11 5.1 7.9l1.5 1.5c-1.1 2.2-.7 5 1.2 6.8q.75.75 1.8 1.2l-.6 2q-1.5-.6-2.7-1.8"/></svg></span></td>
+<td><code>7</code></td>
+<td>玩家位置保存多少天，但不会超过其余历史记录的保存时间。32 名从不休息的玩家每天约占用 6 MB。</td>
+</tr>
+<tr>
+<td><code>shareChatHistory</code></td>
+<td><code>true</code></td>
+<td>让所有使用 PalDefender Client 的玩家（不只是管理员）查看全局聊天。</td>
+</tr>
+<tr>
+<td><code>shareChatSinceFirstJoin</code></td>
+<td><code>true</code></td>
+<td>他们只能查看首次加入之后发送的内容。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="logs">日志文件</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>logChat</code></td>
+<td><code>true</code></td>
+<td>将聊天记录到日志。</td>
+</tr>
+<tr>
+<td><code>logPlayerLogins</code></td>
+<td><code>true</code></td>
+<td>将谁加入和离开记录到日志。</td>
+</tr>
+<tr>
+<td><code>logPlayerDeaths</code></td>
+<td><code>true</code></td>
+<td>将谁死亡及死因记录到日志。</td>
+</tr>
+<tr>
+<td><code>logPlayerBuildings</code></td>
+<td><code>true</code></td>
+<td>将玩家的建造和拆除记录到日志。</td>
+</tr>
+<tr>
+<td><code>logPlayerSummons</code></td>
+<td><code>true</code></td>
+<td>将玩家召唤的突袭头目记录到日志。</td>
+</tr>
+<tr>
+<td><code>logPlayerCaptures</code></td>
+<td><code>true</code></td>
+<td>将玩家捕捉了哪些帕鲁记录到日志。</td>
+</tr>
+<tr>
+<td><code>logCraftings</code></td>
+<td><code>true</code></td>
+<td>将玩家的制作记录到日志。</td>
+</tr>
+<tr>
+<td><code>logTechUnlocks</code></td>
+<td><code>true</code></td>
+<td>将玩家解锁的科技记录到日志。</td>
+</tr>
+<tr>
+<td><code>logFleaMarket</code></td>
+<td><code>true</code></td>
+<td>将跳蚤市场的买卖记录到日志。</td>
+</tr>
+<tr>
+<td><code>logOpenOilrigBoxes</code></td>
+<td><code>true</code></td>
+<td>将谁打开钻井平台宝箱记录到日志。</td>
+</tr>
+<tr>
+<td><code>logHelicopterKills</code></td>
+<td><code>true</code></td>
+<td>将谁击落钻井平台直升机记录到日志。</td>
+</tr>
+<tr>
+<td><code>logPlayerDamage</code></td>
+<td><code>false</code></td>
+<td>将玩家造成的伤害记录到日志。数量很大。</td>
+</tr>
+<tr>
+<td><code>logSummonDamage</code></td>
+<td><code>true</code></td>
+<td>将生成的帕鲁造成和受到的每次攻击记录到单独的文件。</td>
+</tr>
+<tr>
+<td><code>logAllDamage</code></td>
+<td><code>false</code></td>
+<td>将对任何目标的每次攻击记录到单独的文件。在繁忙的服务器上数量很大。</td>
+</tr>
+<tr>
+<td><code>logPlayerIP</code></td>
+<td><code>true</code></td>
+<td>在玩家名称旁记录 IP 地址。</td>
+</tr>
+<tr>
+<td><code>logPlayerUID</code></td>
+<td><code>false</code></td>
+<td>在玩家名称旁记录 PlayerUId。</td>
+</tr>
+<tr>
+<td><code>savePlayerIPs</code></td>
+<td><code>true</code></td>
+<td>在 Players.json 中保存玩家的 IP 地址。</td>
+</tr>
+<tr>
+<td><code>logRCON</code></td>
+<td><code>false</code></td>
+<td>将经由 RCON 的指令记录到日志。</td>
+</tr>
+<tr>
+<td><code>logNetworking</code></td>
+<td><code>false</code></td>
+<td>将玩家的游戏向服务器发出的请求记录到单独的文件。数量很大。</td>
+</tr>
+<tr>
+<td><code>logNetworkingToConsole</code></td>
+<td><code>true</code></td>
+<td>也在服务器控制台中显示。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="webhooks">Discord Webhook</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PalWebhooks.webhookURL_Chat</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布聊天内容的位置。</td>
+</tr>
+<tr>
+<td><code>PalWebhooks.webhookURL_GuildChat</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布公会聊天的位置。</td>
+</tr>
+<tr>
+<td><code>PalWebhooks.webhookURL_Commands</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布所用指令的位置。</td>
+</tr>
+<tr>
+<td><code>PalWebhooks.webhookURL_Deaths</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布死亡信息的位置。</td>
+</tr>
+<tr>
+<td><code>PalWebhooks.webhookURL_JoinLeave</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布加入和离开信息的位置。</td>
+</tr>
+<tr>
+<td><code>PalWebhooks.webhookURL_Summons</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布召唤信息的位置。</td>
+</tr>
+<tr>
+<td><code>PalWebhooks.webhookURL_Oilrig</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布钻井平台动态的位置。</td>
+</tr>
+<tr>
+<td><code>PalWebhooks.webhookURL_AntiCheats</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td>空</td>
+<td>PalDefender 发布作弊被抓信息的位置。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="commands">管理指令</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>useAdminWhitelist</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>true</code></td>
+<td>聊天中的管理指令只接受来自管理员 IP 地址的。</td>
+</tr>
+<tr>
+<td><code>adminIPs</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>127.0.0.1</code></td>
+<td>管理员 IP 地址。</td>
+</tr>
+<tr>
+<td><code>adminAutoLogin</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>false</code></td>
+<td>从管理员 IP 地址加入的人无需密码即成为游戏管理员。</td>
+</tr>
+<tr>
+<td><code>allowGodmodeOnehit</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>false</code></td>
+<td>无敌模式下的管理员一击必杀。</td>
+</tr>
+<tr>
+<td><code>preventAdminPasswordInChat</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></svg></span></td>
+<td><code>true</code></td>
+<td>拦截含有服务器管理员密码的聊天消息。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="server">服务器与 RCON</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>执行内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exitServerOnStartupFailure</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4c2.1 0 4.1.8 5.6 2.3 3.1 3.1 3.1 8.2 0 11.3-1.8 1.9-4.3 2.6-6.7 2.3l.5-2c1.7.2 3.5-.4 4.8-1.7 2.3-2.3 2.3-6.1 0-8.5C15.1 6.6 13.5 6 12 6v4.6l-5-5 5-5zM6.3 17.6C3.7 15 3.3 11 5.1 7.9l1.5 1.5c-1.1 2.2-.7 5 1.2 6.8q.75.75 1.8 1.2l-.6 2q-1.5-.6-2.7-1.8"/></svg></span></td>
+<td><code>true</code></td>
+<td>PalDefender 无法启动时停止服务器，使其绝不在无保护状态下运行。</td>
+</tr>
+<tr>
+<td><code>RCONTimeout</code></td>
+<td><code>31</code></td>
+<td>连续多少秒没有指令后关闭 RCON 连接。</td>
+</tr>
+<tr>
+<td><code>RCONbase64</code></td>
+<td><code>false</code></td>
+<td>将通过 RCON 收到的、能按 Base64 读取的内容全部视为 Base64。不开启时 PalDefender 也能识别 Base64，因此几乎不需要。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="motd">每日消息</h2>
+<p><code>MOTD</code> 是一个由多行文字组成的列表。PalDefender 会替换以下占位符：</p>
+<p><code>{ServerName}</code>, <code>{PlayerName}</code>, <code>{Difficulty}</code>, <code>{DeathPenalty}</code>, <code>{IsPvP}</code>, <code>{IsHardcore}</code>, <code>{FriendlyFire}</code>, <code>{ExpRate}</code>, <code>{PalCaptureRate}</code>, <code>{PalSpawnNumRate}</code>, <code>{EnemyDropItemRate}</code>, <code>{PalEggDefaultHatchingTime}</code>, <code>{DayTimeSpeedRate}</code>, <code>{NightTimeSpeedRate}</code>, <code>{PalStomachDecreaceRate}</code>, <code>{PalStaminaDecreaceRate}</code>, <code>{SupplyDropSpan}</code>, <code>{BaseCampMaxNumInGuild}</code>, <code>{MaxBuildingLimitNum}</code>, <code>{AllowGlobalPalboxExport}</code>, <code>{AllowGlobalPalboxImport}</code></p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">"MOTD"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="s2">"Welcome {PlayerName} to {ServerName}!"</span><span class="p">,</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="s2">"Experience: x{ExpRate}. Have fun!"</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="p">]</span>
+</span></code></pre></div>
+<h2 id="languages">语言</h2>
+<p><code>language</code> 可以是以下值之一：<code>de</code>、<code>en</code>、<code>es</code>、<code>es-MX</code>、<code>fr</code>、<code>id</code>、<code>it</code>、<code>ja</code>、<code>ko</code>、<code>pl</code>、<code>pt-BR</code>、<code>ru</code>、<code>th</code>、<code>tr</code>、<code>vi</code>、<code>zh-Hans</code>、<code>zh-Hant</code>。</p>
+<p>它适用于聊天消息、命令的回复、踢出和封禁的原因，以及 REST API。日志文件和控制台始终使用英语，道具和帕鲁的名称也一样。PalDefender 会翻译自带的默认文本，例如 <code>MOTD</code>，前提是你没有修改过它们。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.indexes", "navigation.path", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link", "content.tooltips"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
