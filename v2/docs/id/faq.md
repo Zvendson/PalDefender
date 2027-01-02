@@ -45,7 +45,7 @@
     Cari versi baru PalDefender sebelum memperbarui server. Versi lama mungkin tidak berjalan dengan game yang baru, dan secara bawaan server lalu berhenti daripada berjalan tanpa perlindungan. Klien juga membutuhkan versi baru.
 
 ??? question "Host-ku tidak mengizinkanku mengunggah berkas DLL."
-    Tanyakan kepada layanan dukungannya apakah mod diizinkan.
+    Tanyakan kepada layanan dukungannya apakah mod diizinkan. Di [mitra](partnerships.md) kami, kamu bisa mengakses semua file servermu.
 
 ## Admin dan peran {#admins}
 

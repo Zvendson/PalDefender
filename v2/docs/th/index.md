@@ -17,6 +17,10 @@ PalDefender ปกป้องเซิร์ฟเวอร์เฉพาะ�
 
 [Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
+[![ลด 30% สำหรับเซิร์ฟเวอร์ Palworld ด้วยโค้ด PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+ลิงก์แอฟฟิลิเอต: ลด 30% ในการชำระเงินครั้งแรกด้วยโค้ด `PALDEFENDER` [เพิ่มเติม](partnerships.md)
+
 ![แอดมินเสก Anubis แล้วมันปรากฏขึ้นในโลก](../assets/client/spawn-pal.mp4)
 
 ## สองส่วน {#two-parts}

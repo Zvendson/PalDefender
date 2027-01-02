@@ -4,6 +4,10 @@
 <a href="https://discord.com/invite/bdTxPbwSEW" target="_blank">![Discord 서버 참여](https://img.shields.io/badge/-Discord%20참여-111111?style=for-the-badge&logo=discord)</a>
 <a href="https://www.nexusmods.com/palworld/mods/451" target="_blank">![Nexus Mods](https://img.shields.io/badge/-Nexus%20Mods-111111?style=for-the-badge&logo=nexusmods)</a>
 
+[![코드 PALDEFENDER로 Palworld 서버 30% 할인](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+제휴 링크: 코드 `PALDEFENDER`로 첫 결제 30% 할인. [자세히](./Partnerships.md)
+
 <div style="display:flex; align-items:center; gap:12px;">
 
   <a href="https://ko-fi.com/T6T014OZZB" target="_blank">

@@ -4,6 +4,10 @@
 <a href="https://discord.com/invite/bdTxPbwSEW" target="_blank">![Discord サーバー](https://img.shields.io/badge/-Join%20our%20Discord-111111?style=for-the-badge&logo=discord)</a>
 <a href="https://www.nexusmods.com/palworld/mods/451" target="_blank">![静的バッジ](https://img.shields.io/badge/-Nexus%20Mods-111111?style=for-the-badge&logo=nexusmods)</a>
 
+[![コード PALDEFENDER で Palworld サーバーが 30% オフ](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+アフィリエイトリンク：コード `PALDEFENDER` で初回のお支払いが 30% オフ。[詳細](./Partnerships.md)
+
 <div style="display:flex; align-items:center; gap:12px;">
 
   <a href="https://ko-fi.com/T6T014OZZB" target="_blank">

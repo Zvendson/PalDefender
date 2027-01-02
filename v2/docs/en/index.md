@@ -17,6 +17,10 @@ PalDefender protects dedicated Palworld servers from cheats, exploits and crashe
 
 [Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
+[![30% off Palworld servers with the code PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+Affiliate link: 30% off your first payment with the code `PALDEFENDER`. [More](partnerships.md)
+
 ![An admin spawns an Anubis, and it appears in the world](../assets/client/spawn-pal.mp4)
 
 ## Two parts

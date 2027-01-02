@@ -17,6 +17,10 @@ PalDefender защищает выделенные серверы Palworld от �
 
 [Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
+[![Скидка 30% на серверы Palworld по коду PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+Партнёрская ссылка: скидка 30% на первый платёж по коду `PALDEFENDER`. [Подробнее](partnerships.md)
+
 ![Админ создаёт Anubis, и тот появляется в мире](../assets/client/spawn-pal.mp4)
 
 ## Две части {#two-parts}

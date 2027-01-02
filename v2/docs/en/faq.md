@@ -45,7 +45,7 @@
     Look for a new version of PalDefender before you update the server. An old version may not start with a new game, and by default the server then stops instead of running without protection. The client also needs a new version.
 
 ??? question "My host does not let me upload DLL files."
-    Ask their support whether they allow mods.
+    Ask their support whether they allow mods. At our [partner](partnerships.md) you can reach all files of your server.
 
 ## Admins and roles {#admins}
 

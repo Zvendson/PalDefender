@@ -1,6 +1,6 @@
 # PalDefender'ı kurma
 
-Windows veya 64 bit Linux üzerinde özel bir Palworld sunucusu gerekir.
+Windows veya 64 bit Linux üzerinde özel bir Palworld sunucusu gerekir. Henüz sunucunuz yoksa [iş ortağımıza](../partnerships.md) bakın.
 
 !!! warning "Sürüm 2 beta aşamasında"
     Hâlâ hatalar içerebilir. Önce sunucunuzun bir kopyasında deneyin ve neyin çalışmadığını bize bildirin. Kararlı sürüm 1.10.2'dir ve [kendi wikisi](https://ultimeit.github.io/PalDefender/) vardır.

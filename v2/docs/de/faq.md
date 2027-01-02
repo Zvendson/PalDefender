@@ -45,7 +45,7 @@
     Such nach einer neuen Version von PalDefender, bevor du den Server aktualisierst. Eine alte Version startet mit einem neuen Spiel vielleicht nicht, und der Server hält dann standardmäßig an, statt ohne Schutz zu laufen. Auch der Client braucht eine neue Version.
 
 ??? question "Bei meinem Hoster kann ich keine DLL-Dateien hochladen."
-    Frag den Support, ob Mods erlaubt sind.
+    Frag den Support, ob Mods erlaubt sind. Bei unserem [Partner](partnerships.md) erreichst du alle Dateien deines Servers.
 
 ## Admins und Rollen {#admins}
 

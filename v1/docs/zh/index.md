@@ -4,6 +4,10 @@
 <a href="https://discord.com/invite/bdTxPbwSEW" target="_blank">![Discord Server](https://img.shields.io/badge/-Join%20our%20Discord-111111?style=for-the-badge&logo=discord)</a>
 <a href="https://www.nexusmods.com/palworld/mods/451" target="_blank">![Static Badge](https://img.shields.io/badge/-Nexus%20Mods-111111?style=for-the-badge&logo=nexusmods)</a>
 
+[![使用优惠码 PALDEFENDER，Palworld 服务器立减 30%](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+推广链接：使用优惠码 `PALDEFENDER`，首次付款减免 30%。[详情](./Partnerships.md)
+
 <div style="display:flex; align-items:center; gap:12px;">
 
   <a href="https://ko-fi.com/T6T014OZZB" target="_blank">

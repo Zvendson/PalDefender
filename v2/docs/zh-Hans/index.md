@@ -17,6 +17,10 @@ PalDefender 保护 Palworld 专用服务器免受作弊、漏洞利用和崩溃�
 
 [Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
+[![使用优惠码 PALDEFENDER，Palworld 服务器立减 30%](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+推广链接：使用优惠码 `PALDEFENDER`，首次付款减免 30%。[详情](partnerships.md)
+
 ![管理员生成了一只 Anubis，它出现在世界中](../assets/client/spawn-pal.mp4)
 
 ## 两个部分 {#two-parts}

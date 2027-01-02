@@ -45,7 +45,7 @@
     Cerca una nuova versione di PalDefender prima di aggiornare il server. Una versione vecchia potrebbe non avviarsi con un gioco nuovo, e per impostazione predefinita il server allora si ferma invece di funzionare senza protezione. Anche il client ha bisogno di una nuova versione.
 
 ??? question "Il mio host non mi lascia caricare file DLL."
-    Chiedi alla loro assistenza se le mod sono consentite.
+    Chiedi alla loro assistenza se le mod sono consentite. Con il nostro [partner](partnerships.md) puoi accedere a tutti i file del tuo server.
 
 ## Admin e ruoli {#admins}
 

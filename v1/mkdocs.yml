@@ -136,6 +136,7 @@ plugins:
             - 자주 묻는 질문: FAQ.md
             - 기능 및 현재 상태: Features.md
             - 설치: Installation.md
+            - 파트너십: Partnerships.md
             - 명령어: Commands/index.md
             - 파일 유형:
                 - 개요: FileTypes/index.md
@@ -199,6 +200,7 @@ plugins:
             - Często zadawane pytania: FAQ.md
             - Funkcje i aktualny stan: Features.md
             - Instalacja: Installation.md
+            - Partnerzy: Partnerships.md
             - Polecenia: Commands/index.md
             - Typy plików:
                 - Przegląd: FileTypes/index.md
@@ -250,6 +252,7 @@ plugins:
             - Perguntas frequentes: FAQ.md
             - Recursos e status atual: Features.md
             - Instalação: Installation.md
+            - Parcerias: Partnerships.md
             - Comandos: Commands/index.md
             - Tipos de arquivo:
                 - Visão geral: FileTypes/index.md
@@ -301,6 +304,7 @@ plugins:
             - Foire aux questions: FAQ.md
             - Fonctionnalités et état actuel: Features.md
             - Installation: Installation.md
+            - Partenariats: Partnerships.md
             - Commandes: Commands/index.md
             - Types de fichiers:
                 - Vue d'ensemble: FileTypes/index.md
@@ -352,6 +356,7 @@ plugins:
             - Часто задаваемые вопросы: FAQ.md
             - Возможности и текущее состояние: Features.md
             - Установка: Installation.md
+            - Партнёрства: Partnerships.md
             - Команды: Commands/index.md
             - Типы файлов:
                 - Обзор: FileTypes/index.md

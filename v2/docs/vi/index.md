@@ -17,6 +17,10 @@ PalDefender bảo vệ các máy chủ riêng của Palworld khỏi gian lận, 
 
 [Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
+[![Giảm 30% cho máy chủ Palworld với mã PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+Liên kết tiếp thị: giảm 30% cho lần thanh toán đầu tiên với mã `PALDEFENDER`. [Xem thêm](partnerships.md)
+
 ![Một quản trị viên tạo ra một con Anubis, và nó xuất hiện trong thế giới](../assets/client/spawn-pal.mp4)
 
 ## Hai phần {#two-parts}

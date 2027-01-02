@@ -45,7 +45,7 @@
     Busca una versión nueva de PalDefender antes de actualizar el servidor. Una versión vieja puede no iniciar con un juego nuevo, y de forma predeterminada el servidor entonces se detiene en lugar de funcionar sin protección. El cliente también necesita una versión nueva.
 
 ??? question "Mi proveedor de hosting no me deja subir archivos DLL."
-    Pregunta a su soporte si permiten mods.
+    Pregunta a su soporte si permiten mods. Con nuestro [socio](partnerships.md) puedes acceder a todos los archivos de tu servidor.
 
 ## Admins y roles {#admins}
 

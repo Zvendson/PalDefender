@@ -1,6 +1,6 @@
 # Cài đặt PalDefender
 
-Bạn cần một máy chủ Palworld riêng trên Windows hoặc Linux 64-bit.
+Bạn cần một máy chủ Palworld riêng trên Windows hoặc Linux 64-bit. Nếu bạn còn đang tìm máy chủ, hãy xem [đối tác](../partnerships.md) của chúng tôi.
 
 !!! warning "Phiên bản 2 đang ở bản beta"
     Nó vẫn có thể có lỗi. Hãy thử trên một bản sao máy chủ của bạn trước, và cho chúng tôi biết điều gì không hoạt động. Phiên bản ổn định là 1.10.2 và có [wiki riêng](https://ultimeit.github.io/PalDefender/).

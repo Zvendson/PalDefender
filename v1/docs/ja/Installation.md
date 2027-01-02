@@ -2,7 +2,7 @@
 
 PalDefender は Windows の専用サーバーで動作し、**v1.9.4 からは Linux の専用サーバーでもネイティブに動作します**。Linux 上で Wine または Proton を介して Windows サーバーと PalDefender を実行する方法も引き続き使えます。
 
-Palworld サーバー自体のインストールについては、ここでは説明しません。
+Palworld サーバー自体のインストールについては、ここでは説明しません。まだサーバーを探している方は、私たちの[パートナー](./Partnerships.md)をご覧ください。
 
 ---
 

@@ -20,6 +20,12 @@ Version 2 adds roles, events, zones, stored bases and the optional **PalDefender
 
 PalDefender 1.X was originally created by [Ultimeit](https://github.com/Ultimeit). PalDefender 2.X is created by [Zvendson](https://github.com/Zvendson).
 
+## Servers at [Physgun](https://phs.gg/paldefender) *(affiliate link)*
+
+[![30% off Palworld servers with the code PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+Physgun rents out game servers, also for Palworld. You can reach all files of your server over SFTP. With the promo code `PALDEFENDER` you pay 30% less on your first payment. The discount counts once; after that you pay the regular price.
+
 ## Working on the wiki
 
 `v1` is the wiki of version 1.10.2, `v2` the one of version 2. Both are built into one site.

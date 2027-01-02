@@ -17,6 +17,10 @@ PalDefender는 Palworld 전용 서버를 치트, 버그 악용, 크래시로부�
 
 [Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
+[![코드 PALDEFENDER로 Palworld 서버 30% 할인](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+제휴 링크: 코드 `PALDEFENDER`로 첫 결제 30% 할인. [자세히](partnerships.md)
+
 ![관리자가 Anubis를 생성하자 월드에 나타나는 모습](../assets/client/spawn-pal.mp4)
 
 ## 두 부분 {#two-parts}

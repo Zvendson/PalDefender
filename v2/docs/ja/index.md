@@ -17,6 +17,10 @@ PalDefender は、Palworld の専用サーバーをチート、不正行為、�
 
 [Discord](https://discord.gg/bdTxPbwSEW) · [Nexus Mods](https://www.nexusmods.com/palworld/mods/451) · [GitHub](https://github.com/Ultimeit/PalDefender) · [Ko-fi](https://ko-fi.com/T6T014OZZB) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=6NVHHB52DSUZA)
 
+[![コード PALDEFENDER で Palworld サーバーが 30% オフ](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+アフィリエイトリンク：コード `PALDEFENDER` で初回のお支払いが 30% オフ。[詳細](partnerships.md)
+
 ![管理者が Anubis を出現させ、ワールドに現れる様子](../assets/client/spawn-pal.mp4)
 
 ## 2 つの構成 {#two-parts}

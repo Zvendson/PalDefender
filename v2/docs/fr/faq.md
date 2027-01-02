@@ -45,7 +45,7 @@
     Cherchez une nouvelle version de PalDefender avant de mettre le serveur à jour. Une ancienne version peut ne pas démarrer avec un nouveau jeu, et par défaut, le serveur s'arrête alors au lieu de tourner sans protection. Le client a aussi besoin d'une nouvelle version.
 
 ??? question "Mon hébergeur ne me laisse pas envoyer de fichiers DLL."
-    Demandez à son support s'il autorise les mods.
+    Demandez à son support s'il autorise les mods. Chez notre [partenaire](partnerships.md), vous accédez à tous les fichiers de votre serveur.
 
 ## Admins et rôles {#admins}
 

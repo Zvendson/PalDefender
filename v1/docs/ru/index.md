@@ -4,6 +4,10 @@
 <a href="https://discord.com/invite/bdTxPbwSEW" target="_blank">![Discord Сервер](https://img.shields.io/badge/-Join%20our%20Discord-111111?style=for-the-badge&logo=discord)</a>
 <a href="https://www.nexusmods.com/palworld/mods/451" target="_blank">![Статический значок](https://img.shields.io/badge/-Nexus%20Mods-111111?style=for-the-badge&logo=nexusmods)</a>
 
+[![Скидка 30% на серверы Palworld по коду PALDEFENDER](https://billing.physgun.com/index.php?m=InfralyAffiliate&action=b&id=b53ea5bbdc57f0ad)](https://phs.gg/paldefender)
+
+Партнёрская ссылка: скидка 30% на первый платёж по коду `PALDEFENDER`. [Подробнее](./Partnerships.md)
+
 <div style="display:flex; align-items:center; gap:12px;">
 
   <a href="https://ko-fi.com/T6T014OZZB" target="_blank">

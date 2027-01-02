@@ -2,7 +2,7 @@
 
 PalDefender runs on Windows dedicated servers and, **since v1.9.4, natively on Linux dedicated servers**. Running the Windows server and PalDefender through Wine or Proton on Linux still works as well.
 
-Installing a Palworld server itself is not covered here.
+Installing a Palworld server itself is not covered here. If you still look for one, see our [partner](./Partnerships.md).
 
 ---
 

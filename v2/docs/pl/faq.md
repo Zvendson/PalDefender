@@ -45,7 +45,7 @@
     Zanim zaktualizujesz serwer, poszukaj nowej wersji PalDefender. Stara wersja może nie uruchomić się z nową grą, a wtedy serwer domyślnie się zatrzymuje, zamiast działać bez ochrony. Klient też potrzebuje nowej wersji.
 
 ??? question "Mój hosting nie pozwala mi wgrywać plików DLL."
-    Zapytaj obsługę, czy dopuszcza mody.
+    Zapytaj obsługę, czy dopuszcza mody. U naszego [partnera](partnerships.md) masz dostęp do wszystkich plików swojego serwera.
 
 ## Admini i role {#admins}
 
